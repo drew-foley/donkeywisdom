@@ -137,9 +137,8 @@ official). Use web search to check whether there is a major newer development \
 Minor stylistic issues are not failures. Anything a reasonable reader could \
 take as a false factual claim about a real person IS a failure.
 
-You may use web search (sparingly). When finished, end your reply with a \
-single JSON object in a ```json code block with exactly these keys:
-{"verdict": "pass" or "fail", "issues": [list of specific problems, empty if pass]}"""
+You may use web search (sparingly). Your final answer is a verdict \
+("pass" or "fail") and a list of specific issues (empty if pass)."""
 
 REVISE_INSTRUCTIONS = """\
 A fact-checker reviewed your draft and found these problems:
@@ -150,3 +149,13 @@ Rewrite the draft fixing every problem. Stay strictly within what the source \
 article supports. If the problems cannot be fixed (e.g. the official is not \
 actually a Democrat, or the core event did not happen as described), set \
 qualifies=false."""
+
+CHECKER_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "verdict": {"type": "string", "enum": ["pass", "fail"]},
+        "issues": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["verdict", "issues"],
+    "additionalProperties": False,
+}

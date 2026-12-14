@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,9 +29,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
 
+      # Only runs here if you add an ANTHROPIC_API_KEY secret. Otherwise stories
+      # are made on your own machine by scripts/local_run.sh (Claude subscription),
+      # which pushes them here and this workflow just rebuilds the site.
       - name: Find, write and fact-check new stories
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && env.HAS_KEY == 'true'
         env:
+          DW_BACKEND: api
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DW_MODEL: ${{ vars.DW_MODEL || 'claude-opus-5-5' }}
           DW_MAX_PUBLISH: ${{ vars.DW_MAX_PUBLISH || '3' }}
@@ -39,7 +45,7 @@ jobs:
         run: python engine/run.py
 
       - name: Commit new stories
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && env.HAS_KEY == 'true'
         run: |
           git config user.name "donkeywisdom-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -26,6 +26,11 @@ Set these as GitHub Actions variables, or as env vars when running locally:
 
 You can change the schedule in the `cron:` line of the workflow.
 
+## Where the AI runs
+
+- **On this machine (default):** `scripts/local_run.sh` uses the local Claude Code login (your Claude subscription), pushes new stories to GitHub, and GitHub rebuilds the site. The machine has to be on for it to run.
+- **In GitHub Actions:** add an `ANTHROPIC_API_KEY` repo secret and the scheduled workflow generates stories itself (`DW_BACKEND=api`).
+
 ## Run locally
 
 ```bash

@@ -3,3 +3,4 @@ _site/
 __pycache__/
 *.pyc
 .env
+logs/

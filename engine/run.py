@@ -8,7 +8,8 @@
 4. Passing stories are appended to data/stories.json.
 
 Usage:  python engine/run.py [--dry-run] [--max N]
-Needs ANTHROPIC_API_KEY (or an `ant auth login` profile) in the environment.
+By default it runs the local Claude Code CLI (your Claude subscription).
+Set DW_BACKEND=api to use ANTHROPIC_API_KEY instead.
 """
 
 from __future__ import annotations
@@ -18,13 +19,14 @@ import hashlib
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
-import time
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-import anthropic
 import feedparser
 import requests
 import trafilatura
@@ -44,11 +46,6 @@ MAX_PUBLISH = int(os.environ.get("DW_MAX_PUBLISH", "3"))
 MIN_OUTRAGE = int(os.environ.get("DW_MIN_OUTRAGE", "6"))
 
 UA = "Mozilla/5.0 (compatible; DonkeyWisdomBot/1.0; +https://donkeywisdom.com)"
-# Server-side refusal fallback: if the model declines, the API reruns the
-# request on a fallback model inside the same call.
-FALLBACK_BETA = "server-side-fallback-2026-07-01"
-
-client = anthropic.Anthropic()
 
 
 def log(*a):
@@ -131,51 +128,93 @@ def gather_headlines(seen: dict) -> list[dict]:
 
 
 # ---------------------------------------------------------------- Claude helpers
+#
+# Two backends:
+#   claude-code (default): runs the local `claude` CLI (Claude Code) in print
+#       mode, so it uses whatever Claude Code is logged in with on this
+#       machine, e.g. your Claude subscription.
+#   api: calls the Anthropic API directly (needs ANTHROPIC_API_KEY); use this
+#       when running in GitHub Actions.
 
-def call_claude(*, system, messages, effort, schema=None, tools=None, max_tokens=16000):
-    kwargs = dict(
-        model=MODEL,
-        max_tokens=max_tokens,
-        system=system,
-        messages=messages,
-        output_config={"effort": effort},
-    )
-    if schema:
-        kwargs["output_config"]["format"] = {"type": "json_schema", "schema": schema}
-    if tools:
-        kwargs["tools"] = tools
-    if MODEL in ("claude-opus-5-5", "claude-fable-5-2", "claude-sonnet-5-5"):
-        kwargs["betas"] = [FALLBACK_BETA]
-        kwargs["fallbacks"] = "default"
-        resp = client.beta.messages.create(**kwargs)
+BACKEND = os.environ.get("DW_BACKEND", "claude-code")
+CLAUDE_BIN = os.environ.get("DW_CLAUDE_BIN", shutil.which("claude") or "claude")
+_client = None
+
+
+def ask(*, system: str, user: str, schema: dict, effort: str, web_search: bool = False) -> dict:
+    """Send one prompt to Claude and return the JSON object matching `schema`."""
+    if BACKEND == "api":
+        return _ask_api(system, user, schema, effort, web_search)
+    return _ask_claude_code(system, user, schema, effort, web_search)
+
+
+def _ask_claude_code(system, user, schema, effort, web_search) -> dict:
+    tools = "WebSearch" if web_search else ""
+    cmd = [CLAUDE_BIN, "-p",
+           "--model", MODEL,
+           "--effort", effort,
+           "--system-prompt", system,
+           "--json-schema", json.dumps(schema),
+           "--output-format", "json",
+           "--tools", tools,
+           "--strict-mcp-config",
+           "--no-session-persistence"]
+    if web_search:
+        cmd += ["--allowedTools", "WebSearch"]
+    # Run from an empty temp dir so no project files / CLAUDE.md leak in.
+    with tempfile.TemporaryDirectory() as tmp:
+        proc = subprocess.run(cmd, input=user, capture_output=True, text=True,
+                              cwd=tmp, timeout=900)
+    try:
+        out = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        raise RuntimeError(f"claude CLI failed: {(proc.stderr or proc.stdout)[-500:]}")
+    if out.get("is_error") or out.get("subtype") != "success":
+        raise RuntimeError(f"claude CLI error: {out.get('result') or out.get('subtype')}")
+    data = out.get("structured_output")
+    if not isinstance(data, dict):
+        raise RuntimeError("claude CLI returned no structured output")
+    return data
+
+
+def _ask_api(system, user, schema, effort, web_search) -> dict:
+    global _client
+    import anthropic
+    _client = _client or anthropic.Anthropic()
+    kwargs = dict(model=MODEL, max_tokens=16000, system=system,
+                  messages=[{"role": "user", "content": user}],
+                  output_config={"effort": effort})
+    if web_search:
+        kwargs["tools"] = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 4}]
+        kwargs["messages"][0]["content"] += (
+            "\n\nWhen finished, end your reply with a single JSON object in a ```json "
+            "code block matching this schema:\n" + json.dumps(schema))
     else:
-        resp = client.messages.create(**kwargs)
-
-    # Resume server-tool turns that paused (web search loop limit).
-    resumes = 0
-    while resp.stop_reason == "pause_turn" and resumes < 5:
-        resumes += 1
-        kwargs["messages"] = kwargs["messages"] + [{"role": "assistant", "content": resp.content}]
-        resp = (client.beta.messages.create(**kwargs) if "betas" in kwargs
-                else client.messages.create(**kwargs))
-
-    if resp.stop_reason == "refusal":
-        raise RuntimeError("model declined the request")
-    if resp.stop_reason == "max_tokens":
-        raise RuntimeError("response hit max_tokens")
-    if resp.stop_reason == "pause_turn":
-        raise RuntimeError("turn still paused after 5 resumes")
-    return resp
-
-
-def text_of(resp) -> str:
-    return "".join(b.text for b in resp.content if b.type == "text")
-
-
-def parse_json_reply(text: str) -> dict:
-    m = re.findall(r"```json\s*(\{.*?\})\s*```", text, re.S)
-    raw = m[-1] if m else text[text.rfind("{"):]
-    return json.loads(raw)
+        kwargs["output_config"]["format"] = {"type": "json_schema", "schema": schema}
+    if MODEL in ("claude-opus-5-5", "claude-fable-5-2", "claude-sonnet-5-5"):
+        # Server-side refusal fallback: if the model declines, the API reruns
+        # the request on a fallback model inside the same call.
+        kwargs["betas"] = ["server-side-fallback-2026-07-01"]
+        kwargs["fallbacks"] = "default"
+        create = _client.beta.messages.create
+    else:
+        create = _client.messages.create
+    try:
+        resp = create(**kwargs)
+        resumes = 0
+        while resp.stop_reason == "pause_turn" and resumes < 5:
+            resumes += 1
+            kwargs["messages"] = kwargs["messages"] + [{"role": "assistant", "content": resp.content}]
+            resp = create(**kwargs)
+    except anthropic.APIError as e:
+        raise RuntimeError(f"API error: {e.__class__.__name__}: {e}")
+    if resp.stop_reason in ("refusal", "max_tokens", "pause_turn"):
+        raise RuntimeError(f"API stop_reason={resp.stop_reason}")
+    text = "".join(b.text for b in resp.content if b.type == "text")
+    if web_search:
+        m = re.findall(r"```json\s*(\{.*?\})\s*```", text, re.S)
+        text = m[-1] if m else text[text.rfind("{"):]
+    return json.loads(text)
 
 
 # ---------------------------------------------------------------- pipeline steps
@@ -187,9 +226,8 @@ def triage(items: list[dict], published: list[dict]) -> list[dict]:
     msg = (f"Already published (do not repeat these events):\n{recent}\n\n"
            f"Recent headlines:\n" + "\n".join(lines) +
            f"\n\nReturn up to {MAX_CANDIDATES} picks, best first.")
-    resp = call_claude(system=prompts.TRIAGE_SYSTEM, effort="low", schema=prompts.TRIAGE_SCHEMA,
-                       messages=[{"role": "user", "content": msg}])
-    picks = json.loads(text_of(resp))["picks"]
+    picks = ask(system=prompts.TRIAGE_SYSTEM, user=msg, effort="low",
+                schema=prompts.TRIAGE_SCHEMA)["picks"]
     out = []
     for p in sorted(picks, key=lambda p: -p["score"]):
         if 0 <= p["index"] < len(items):
@@ -214,18 +252,12 @@ def fetch_article(url: str) -> tuple[str, str] | None:
 
 def write_draft(article: str, cand: dict, revise_issues: list[str] | None = None,
                 previous: dict | None = None) -> dict:
-    messages = [{"role": "user", "content":
-                 f"Source: {cand['source']}\nURL: {cand['link']}\nHeadline: {cand['title']}\n\n"
-                 f"<article>\n{article}\n</article>"}]
+    msg = (f"Source: {cand['source']}\nURL: {cand['link']}\nHeadline: {cand['title']}\n\n"
+           f"<article>\n{article}\n</article>")
     if revise_issues:
-        messages += [
-            {"role": "assistant", "content": json.dumps(previous)},
-            {"role": "user", "content": prompts.REVISE_INSTRUCTIONS.format(
-                issues="\n".join(f"- {i}" for i in revise_issues))},
-        ]
-    resp = call_claude(system=prompts.WRITER_SYSTEM, effort="medium",
-                       schema=prompts.WRITER_SCHEMA, messages=messages)
-    return json.loads(text_of(resp))
+        msg += (f"\n\nYour previous draft:\n<draft>\n{json.dumps(previous, indent=2, ensure_ascii=False)}\n</draft>\n\n"
+                + prompts.REVISE_INSTRUCTIONS.format(issues="\n".join(f"- {i}" for i in revise_issues)))
+    return ask(system=prompts.WRITER_SYSTEM, user=msg, effort="medium", schema=prompts.WRITER_SCHEMA)
 
 
 def fact_check(article: str, cand: dict, draft: dict) -> dict:
@@ -235,15 +267,13 @@ def fact_check(article: str, cand: dict, draft: dict) -> dict:
            f"Today's date: {datetime.now(timezone.utc):%Y-%m-%d}\n\n"
            f"<article>\n{article}\n</article>\n\n"
            f"<draft>\n{json.dumps(payload, indent=2, ensure_ascii=False)}\n</draft>")
-    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 4}]
-    resp = call_claude(system=prompts.CHECKER_SYSTEM, effort="high", tools=tools,
-                       messages=[{"role": "user", "content": msg}])
     try:
-        result = parse_json_reply(text_of(resp))
+        result = ask(system=prompts.CHECKER_SYSTEM, user=msg, effort="high",
+                     schema=prompts.CHECKER_SCHEMA, web_search=True)
         assert result.get("verdict") in ("pass", "fail")
-    except Exception:
-        # Fail closed: if we can't read the verdict, don't publish.
-        return {"verdict": "fail", "issues": ["fact-checker verdict unreadable"]}
+    except (RuntimeError, AssertionError, ValueError) as e:
+        # Fail closed: if we can't get a clear verdict, don't publish.
+        return {"verdict": "fail", "issues": [f"fact-checker error: {e}"]}
     return result
 
 
@@ -320,9 +350,6 @@ def main():
         seen[url_key(cand["link"])] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         try:
             story = process(cand)
-        except anthropic.APIError as e:
-            log(f"    API error: {e.__class__.__name__}: {e}")
-            continue
         except RuntimeError as e:
             log(f"    skipped: {e}")
             continue
