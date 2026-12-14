@@ -1,36 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title id="title">Donkey Wisdom mascot</title>
-  <desc id="desc">A smug cartoon donkey wearing a lopsided graduation cap and thick round glasses.</desc>
-  <rect width="256" height="256" rx="36" fill="#fff8e7"/>
-  <g stroke="#1b2a4a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-    <!-- long upright ears -->
-    <path fill="#8a8f98" d="M73 83C55 62 46 29 56 16c8-10 25 2 34 20l13 49z"/>
-    <path fill="#8a8f98" d="M176 84l13-49c7-22 22-34 32-22 10 13 1 46-17 70z"/>
-    <path fill="#c8102e" stroke-width="6" d="M69 61c-6-15-7-27-2-32 6 1 15 13 21 30z"/>
-    <path fill="#c8102e" stroke-width="6" d="M188 59c6-16 13-27 20-30 5 6 3 19-3 34z"/>
-    <!-- head and long muzzle -->
-    <path fill="#8a8f98" d="M72 84c-18 16-25 42-21 71 4 32 26 55 60 63 16 4 37 4 52-1 32-10 49-31 53-63 4-30-4-54-21-70-20-19-44-27-65-27S91 65 72 84z"/>
-    <path fill="#8a8f98" d="M83 150c-4 11-1 27 11 36 12 9 49 11 67 0 13-8 17-24 12-36-8-19-23-27-45-27s-37 8-45 27z"/>
-    <path fill="#fff8e7" d="M96 152c-3 7-1 17 7 22 9 6 34 7 48 0 8-5 10-15 7-22-5-11-15-16-31-16s-26 5-31 16z"/>
-    <!-- glasses -->
-    <circle cx="94" cy="119" r="28" fill="#fff8e7"/>
-    <circle cx="163" cy="119" r="28" fill="#fff8e7"/>
-    <path fill="none" d="M122 116c5-5 9-5 14 0"/>
-    <path fill="none" d="M67 113c-8-4-13-4-18 0M190 113c8-4 13-4 18 0"/>
-    <!-- eyes, with the clueless sideways glance -->
-    <ellipse cx="96" cy="122" rx="7" ry="10" fill="#1b2a4a" stroke="none"/>
-    <ellipse cx="161" cy="122" rx="7" ry="10" fill="#1b2a4a" stroke="none"/>
-    <circle cx="98" cy="118" r="2.5" fill="#fff8e7" stroke="none"/>
-    <circle cx="163" cy="118" r="2.5" fill="#fff8e7" stroke="none"/>
-    <!-- nostrils and smug smile -->
-    <ellipse cx="112" cy="166" rx="6" ry="4" fill="#1b2a4a" stroke="none"/>
-    <ellipse cx="145" cy="166" rx="6" ry="4" fill="#1b2a4a" stroke="none"/>
-    <path fill="none" d="M119 178c8 4 16 4 24-1"/>
-    <!-- lopsided graduation cap -->
-    <path fill="#c8102e" d="M67 74l61-27 66 18-62 29z"/>
-    <path fill="#c8102e" d="M94 75v20c15 10 39 11 55 1V75"/>
-    <path fill="none" d="M193 66v29"/>
-    <circle cx="193" cy="98" r="5" fill="#c8102e"/>
-    <path fill="none" d="M193 102c-4 7-4 12 1 17M193 102c4 7 4 12-1 17"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 260" role="img" aria-labelledby="title desc">
+<title id="title">Donkey Wisdom — Loose Tongue</title>
+<desc id="desc">A cross-eyed donkey in a campaign bandanna grins so wide his tongue flops out.</desc>
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial Black, Impact, sans-serif">
+<g id="mascot">
+<ellipse cx="121" cy="143" rx="101" ry="101" fill="#fff8e7" stroke="#1b2a4a" stroke-width="6"/>
+<path d="M27 174A99 99 0 0 0 207 192L151 145Z" fill="#c8102e"/>
+<path d="M78 207Q56 199 16 215L30 193L11 181Q36 167 68 181L97 190Z" fill="#c8102e" stroke="#1b2a4a" stroke-width="5.5"/>
+<path d="M31 188Q49 187 63 195" fill="none" stroke="#1b2a4a" stroke-width="3"/>
+<path d="M62 193L75 163L54 173L62 144L43 151L60 124L46 124Q66 96 86 91L76 78Q101 76 115 88Q159 113 133 164Z" fill="#1b2a4a"/>
+<g transform="translate(143 100) rotate(2) scale(-0.9 0.903)">
+<path d="M-11 2 C-15-17-28-36-22-69 Q-17-93-4-101 C3-106 12-96 17-84 C32-51 11-22 11 2Z" fill="#8a7f78" stroke="#1b2a4a" stroke-width="5.7"/>
+<path d="M-23-66 Q-19-91-5-102 Q4-108 16-86 L20-75 Q12-80 9-75 L5-81 Q-6-89-23-66Z" fill="#1b2a4a"/>
+<path d="M-5-9 C-10-27-21-50-8-78 Q-4-86 2-79 C17-60 6-29-5-9Z" fill="#e9e4dc"/>
+<path d="M-6-12 Q6-45-3-65 Q10-52 1-25 L6-29Z" fill="#1b2a4a"/>
+</g>
+<g transform="translate(108 106) rotate(-40) scale(1.04 1.184)">
+<path d="M-11 2 C-15-17-28-36-22-69 Q-17-93-4-101 C3-106 12-96 17-84 C32-51 11-22 11 2Z" fill="#8a7f78" stroke="#1b2a4a" stroke-width="5.7"/>
+<path d="M-23-66 Q-19-91-5-102 Q4-108 16-86 L20-75 Q12-80 9-75 L5-81 Q-6-89-23-66Z" fill="#1b2a4a"/>
+<path d="M-5-9 C-10-27-21-50-8-78 Q-4-86 2-79 C17-60 6-29-5-9Z" fill="#e9e4dc"/>
+<path d="M-6-12 Q6-45-3-65 Q10-52 1-25 L6-29Z" fill="#1b2a4a"/>
+</g>
+<path d="M65 189Q85 167 79 140C74 103 103 77 136 81Q167 83 182 116L219 155L183 214L128 196L110 221Q84 218 65 189Z" fill="#8a7f78" stroke="#1b2a4a" stroke-width="6"/>
+<path d="M80 159Q87 174 104 171Q126 167 129 146Q127 167 145 176L136 192L116 203L100 198Z" fill="#6b6060"/>
+<path d="M62 182Q86 209 131 202L119 230Q67 223 55 194Z" fill="#c8102e" stroke="#1b2a4a" stroke-width="5.5"/>
+<path d="M93.079 201.219 94.344 207.989 100.945 209.955 94.897 213.25 95.067 220.135 90.064 215.402 83.569 217.691 86.525 211.47 82.34 206 89.17 206.889Z" fill="#fff8e7"/>
+<path d="M99 106Q95 91 81 85Q95 80 107 83L102 67Q116 68 126 79L130 64Q144 72 150 87L165 86L155 98L139 93L142 104L121 95L122 106L111 99Z" fill="#1b2a4a"/>
+<path d="M84 127Q87 111 104 105Q93 117 84 127M114 95L111 80L126 91Z" fill="#737482"/>
+<ellipse cx="170" cy="118" rx="19" ry="27" fill="#ffffff" stroke="#1b2a4a" stroke-width="4.8" transform="rotate(-17 170 118)"/>
+<ellipse cx="132" cy="125" rx="24" ry="30" fill="#ffffff" stroke="#1b2a4a" stroke-width="5" transform="rotate(-15 132 125)"/>
+<ellipse cx="160" cy="124" rx="6" ry="9" fill="#1b2a4a" transform="rotate(-12 160 124)"/>
+<ellipse cx="158.5" cy="121" rx="1.8" ry="1.9" fill="#ffffff"/>
+<ellipse cx="144" cy="127" rx="7.5" ry="10" fill="#1b2a4a" transform="rotate(-12 144 127)"/>
+<ellipse cx="142.5" cy="124" rx="1.8" ry="1.9" fill="#ffffff"/>
+<path d="M109 101Q117 92 130 95M155 85Q168 82 177 92" fill="none" stroke="#1b2a4a" stroke-width="5"/>
+<path d="M121 168Q151 165 165 151L192 140Q204 134 215 141L239 157Q256 169 249 188L240 210Q233 227 205 227L180 226Q158 225 146 208L125 184Q119 178 121 168Z" fill="#e9e4dc" stroke="#1b2a4a" stroke-width="5.8"/>
+<path d="M128 177Q145 180 164 199Q180 221 212 221L223 221Q217 226 182 223Q163 222 150 207Z" fill="#d3c9be"/>
+<path d="M121 170Q136 167 149 161L150 180L125 176Z" fill="#e9e4dc"/>
+<path d="M121 169C142 188 181 189 218 193Q224 194 219 203Q201 222 175 214Q151 208 132 183Z" fill="#1b2a4a" stroke="#1b2a4a" stroke-width="3"/>
+<path d="M140 180L162 186L159 201Q150 203 142 195Z M162 186L182 189L180 205Q168 207 159 202Z" fill="#ffffff" stroke="#1b2a4a" stroke-width="3.3"/>
+<path d="M181 215 C191 196 215 194 224 205 Q231 212 227 229 C223 248 208 256 195 249 Q181 244 185 226 Q187 220 181 215Z" fill="#f17477" stroke="#1b2a4a" stroke-width="5"/>
+<path d="M207 211Q201 217 201 229" fill="none" stroke="#c8102e" stroke-width="3.5"/>
+<path d="M115 177Q113 166 126 164" fill="none" stroke="#1b2a4a" stroke-width="4.8"/>
+<g transform="translate(199 162) rotate(-33) scale(1.12)">
+<path d="M-9 3 C-11-4-5-10 2-9 C11-8 12 2 7 7 Q4 10 1 6 Q-2 2-6 5 Q-9 6-9 3Z" fill="#1b2a4a"/>
+<path d="M-13-3 Q-9-17 3-13 Q-7-11-13-3" fill="#d3c9be"/>
+</g>
+<g transform="translate(235 176) rotate(23) scale(0.83)">
+<path d="M-9 3 C-11-4-5-10 2-9 C11-8 12 2 7 7 Q4 10 1 6 Q-2 2-6 5 Q-9 6-9 3Z" fill="#1b2a4a"/>
+<path d="M-13-3 Q-9-17 3-13 Q-7-11-13-3" fill="#d3c9be"/>
+</g>
+<g transform="translate(170 170)">
+<ellipse cx="0" cy="0" rx="2.1" ry="2.1" fill="#6b6060"/>
+<ellipse cx="8" cy="-3" rx="1.65" ry="1.65" fill="#6b6060"/>
+<ellipse cx="6" cy="5" rx="1.45" ry="1.45" fill="#6b6060"/>
+</g>
+<path d="M92 153Q87 161 87 168L101 162L96 172Q111 168 115 158Q100 164 92 153Z" fill="#6b6060"/>
+<path d="M222 94L228 79M228 108L246 101" fill="none" stroke="#c8102e" stroke-width="5"/>
+</g>
+<g id="wordmark" aria-label="DONKEY WISDOM">
+<g transform="translate(276 117) skewX(-10) scale(0.99 1.205)">
+<text font-size="100" font-weight="900" letter-spacing="4" x="0" y="0" textLength="493" lengthAdjust="spacingAndGlyphs" fill="#1b2a4a" stroke="#1b2a4a" stroke-width="5" stroke-linejoin="round">DONKEY</text>
+</g>
+<g transform="translate(270 212) skewX(-10) scale(1.012 1.068)">
+<text font-size="100" font-weight="900" letter-spacing="2" x="0" y="0" textLength="498" lengthAdjust="spacingAndGlyphs" fill="#c8102e" stroke="#c8102e" stroke-width="5" stroke-linejoin="round">WISDOM</text>
+</g>
+<path d="M267 229L770 226L759 235L259 235Z" fill="#1b2a4a"/>
+</g>
+</g>
 </svg>
