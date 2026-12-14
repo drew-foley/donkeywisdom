@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+{% if heading %}<h1 class="section">{{ heading }}</h1>{% endif %}
+{% if not stories %}<p class="empty">The donkeys are out gathering wisdom. Check back soon.</p>{% endif %}
+<div class="feed">
+{% for s in stories %}{% include "_card.html" %}{% endfor %}
+</div>
+{% if pages > 1 %}
+<nav class="pager">
+  {% if page > 1 %}<a href="{{ '/' if page == 2 else '/page/' ~ (page-1) ~ '/' }}">← Newer</a>{% endif %}
+  <span>Page {{ page }} of {{ pages }}</span>
+  {% if page < pages %}<a href="/page/{{ page+1 }}/">Older →</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

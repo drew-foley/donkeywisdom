@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Donkey Wisdom mascot</title>
+  <desc id="desc">A smug cartoon donkey wearing a lopsided graduation cap and thick round glasses.</desc>
+  <rect width="256" height="256" rx="36" fill="#fff8e7"/>
+  <g stroke="#1b2a4a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long upright ears -->
+    <path fill="#8a8f98" d="M73 83C55 62 46 29 56 16c8-10 25 2 34 20l13 49z"/>
+    <path fill="#8a8f98" d="M176 84l13-49c7-22 22-34 32-22 10 13 1 46-17 70z"/>
+    <path fill="#c8102e" stroke-width="6" d="M69 61c-6-15-7-27-2-32 6 1 15 13 21 30z"/>
+    <path fill="#c8102e" stroke-width="6" d="M188 59c6-16 13-27 20-30 5 6 3 19-3 34z"/>
+    <!-- head and long muzzle -->
+    <path fill="#8a8f98" d="M72 84c-18 16-25 42-21 71 4 32 26 55 60 63 16 4 37 4 52-1 32-10 49-31 53-63 4-30-4-54-21-70-20-19-44-27-65-27S91 65 72 84z"/>
+    <path fill="#8a8f98" d="M83 150c-4 11-1 27 11 36 12 9 49 11 67 0 13-8 17-24 12-36-8-19-23-27-45-27s-37 8-45 27z"/>
+    <path fill="#fff8e7" d="M96 152c-3 7-1 17 7 22 9 6 34 7 48 0 8-5 10-15 7-22-5-11-15-16-31-16s-26 5-31 16z"/>
+    <!-- glasses -->
+    <circle cx="94" cy="119" r="28" fill="#fff8e7"/>
+    <circle cx="163" cy="119" r="28" fill="#fff8e7"/>
+    <path fill="none" d="M122 116c5-5 9-5 14 0"/>
+    <path fill="none" d="M67 113c-8-4-13-4-18 0M190 113c8-4 13-4 18 0"/>
+    <!-- eyes, with the clueless sideways glance -->
+    <ellipse cx="96" cy="122" rx="7" ry="10" fill="#1b2a4a" stroke="none"/>
+    <ellipse cx="161" cy="122" rx="7" ry="10" fill="#1b2a4a" stroke="none"/>
+    <circle cx="98" cy="118" r="2.5" fill="#fff8e7" stroke="none"/>
+    <circle cx="163" cy="118" r="2.5" fill="#fff8e7" stroke="none"/>
+    <!-- nostrils and smug smile -->
+    <ellipse cx="112" cy="166" rx="6" ry="4" fill="#1b2a4a" stroke="none"/>
+    <ellipse cx="145" cy="166" rx="6" ry="4" fill="#1b2a4a" stroke="none"/>
+    <path fill="none" d="M119 178c8 4 16 4 24-1"/>
+    <!-- lopsided graduation cap -->
+    <path fill="#c8102e" d="M67 74l61-27 66 18-62 29z"/>
+    <path fill="#c8102e" d="M94 75v20c15 10 39 11 55 1V75"/>
+    <path fill="none" d="M193 66v29"/>
+    <circle cx="193" cy="98" r="5" fill="#c8102e"/>
+    <path fill="none" d="M193 102c-4 7-4 12 1 17M193 102c4 7 4 12-1 17"/>
+  </g>
+</svg>

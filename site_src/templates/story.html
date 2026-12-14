@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block description %}{{ s.dek }}{% endblock %}
+{% block head %}
+<meta property="og:title" content="{{ s.headline }}">
+<meta property="og:description" content="{{ s.dek }}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{{ site.url }}/story/{{ s.slug }}/">
+<meta property="og:image" content="{{ site.url }}/static/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+{% endblock %}
+{% block main %}
+<article class="story">
+  <div class="meta">
+    <span class="state">{{ s.state }}</span>
+    {% for t in s.tags %}<a class="tag" href="/tag/{{ t|tag_slug }}/">{{ t }}</a>{% endfor %}
+  </div>
+  <h1>{{ s.headline }}</h1>
+  <p class="dek">{{ s.dek }}</p>
+  <p class="byline">{{ s.dt|date }} · Starring {{ s.official_name }}, {{ s.official_title }}</p>
+  {% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  <div class="meter-box">Outrage meter: <span class="meter">{% for i in range(s.outrage_score) %}🫏{% endfor %}</span> {{ s.outrage_score }}/10</div>
+  <aside class="source">
+    <strong>Read the full story:</strong>
+    <a href="{{ s.source_url }}" rel="noopener" target="_blank">{{ s.source_title }}</a> — {{ s.source_name }}
+    <div class="fc">✔ Fact-checked against the source ({{ s.fact_check }})</div>
+  </aside>
+</article>
+{% endblock %}

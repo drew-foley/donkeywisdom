@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<h1 class="section">Hall of Shame</h1>
+<p class="intro">Elected officials ranked by total outrage points earned on this site.</p>
+{% if not ranked %}<p class="empty">No inductees yet.</p>{% endif %}
+<ol class="hall">
+{% for (name, title_, state), r in ranked %}
+  <li>
+    <div class="who"><strong>{{ name }}</strong> <span>{{ title_ }} · {{ state }}</span></div>
+    <div class="pts">{{ r.outrage }} pts · {{ r.count }} {{ 'story' if r.count == 1 else 'stories' }}</div>
+    <ul>{% for s in r.stories[:3] %}<li><a href="/story/{{ s.slug }}/">{{ s.headline }}</a></li>{% endfor %}</ul>
+  </li>
+{% endfor %}
+</ol>
+{% endblock %}

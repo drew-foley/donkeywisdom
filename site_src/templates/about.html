@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="story">
+<h1>About Donkey Wisdom</h1>
+<p>Donkey Wisdom keeps track of the most head-scratching decisions made by Democratic elected officials across the country: governors, mayors, legislators, DAs, councils and school boards.</p>
+<h2>How it works</h2>
+<p>An automated news desk reads dozens of national and local news sources every few hours. When it finds a real decision by a Democratic official, it writes a short summary and a (hopefully) funny headline.</p>
+<p>Every story then goes to a separate, adversarial fact-checker. It compares each claim against the original article and checks the official's party and office with an independent web search. Stories that don't pass aren't published.</p>
+<p>Every story links to the original reporting. Read it and decide for yourself.</p>
+<h2>Fine print</h2>
+<p>Headlines are humor and opinion. The facts in each summary come from the linked source. If we got something wrong, email <a href="mailto:{{ site.corrections_email }}">{{ site.corrections_email }}</a> and we'll fix it.</p>
+</article>
+{% endblock %}

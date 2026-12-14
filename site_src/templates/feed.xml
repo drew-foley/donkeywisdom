@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>{{ site.name }}</title>
+<link>{{ site.url }}/</link>
+<description>{{ site.tagline }}</description>
+{% for s in stories %}<item>
+<title>{{ s.headline }}</title>
+<link>{{ site.url }}/story/{{ s.slug }}/</link>
+<guid>{{ site.url }}/story/{{ s.slug }}/</guid>
+<pubDate>{{ s.rfc822 }}</pubDate>
+<description>{{ s.dek }}</description>
+</item>
+{% endfor %}</channel>
+</rss>

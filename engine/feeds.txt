@@ -1,0 +1,25 @@
+# One RSS/Atom feed per line. Lines starting with # are ignored.
+# National politics
+https://moxie.foxnews.com/google-publisher/politics.xml
+https://nypost.com/politics/feed/
+https://www.washingtonexaminer.com/feed
+https://freebeacon.com/feed/
+https://thehill.com/homenews/state-watch/feed/
+https://thehill.com/homenews/feed/
+https://www.dailywire.com/feeds/rss.xml
+https://www.nationalreview.com/feed/
+https://feeds.npr.org/1014/rss.xml
+https://www.theblaze.com/feeds/feed.rss
+https://www.dailysignal.com/feed/
+https://www.washingtontimes.com/rss/headlines/news/politics/
+https://justthenews.com/rss.xml
+https://pjmedia.com/feed
+https://www.foxnews.com/rss
+https://www.thecentersquare.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc
+https://reason.com/feed/
+https://www.realclearpolitics.com/index.xml
+# State / local politics
+https://calmatters.org/feed/
+https://www.oregonlive.com/arc/outboundfeeds/rss/category/politics/
+https://www.seattletimes.com/seattle-news/politics/feed/
+https://ny.chalkbeat.org/arc/outboundfeeds/rss/

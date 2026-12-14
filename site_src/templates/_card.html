@@ -1,0 +1,10 @@
+<article class="card">
+  <div class="meta">
+    <span class="state">{{ s.state }}</span>
+    {% for t in s.tags %}<a class="tag" href="/tag/{{ t|tag_slug }}/">{{ t }}</a>{% endfor %}
+    <span class="meter" title="Outrage meter: {{ s.outrage_score }}/10">{% for i in range(s.outrage_score) %}🫏{% endfor %}</span>
+  </div>
+  <h2><a href="/story/{{ s.slug }}/">{{ s.headline }}</a></h2>
+  <p class="dek">{{ s.dek }}</p>
+  <p class="byline">{{ s.dt|date }} · Source: <a href="{{ s.source_url }}" rel="noopener" target="_blank">{{ s.source_name }}</a></p>
+</article>
