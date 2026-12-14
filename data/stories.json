@@ -1,5 +1,52 @@
 [
   {
+    "id": "db37009e64af1e44",
+    "slug": "2026-12-14-newsom-packs-up-his-office-moves-to-pack-up-death-row-too",
+    "headline": "Newsom Packs Up His Office, Moves to Pack Up Death Row Too",
+    "dek": "California's term-limited governor announced he would commute the sentences of the 548 people he counts as under death sentence to life without parole, though 382 of the commutations need the state Supreme Court's approval.",
+    "summary": "With his term ending in January, Gov. Gavin Newsom announced on Nov. 5 that he plans to commute the sentences of what he called the \"548 people now under death sentence in California\" to life without parole. The Death Penalty Information Center calls it the largest act of mass clemency in U.S. history. In a letter \"to all Californians,\" Newsom wrote that \"state-sanctioned killing is incompatible with California's values.\" The list includes Richard Allen Davis, who murdered 12-year-old Polly Klaas, and Charles Ng, who was convicted of killing 11 people.\n\nIt isn't a done deal. Under the state constitution, anyone convicted of more than one felony needs a clemency recommendation from the California Supreme Court. According to Newsom's office, that covers 382 prisoners, Davis among them. Newsom asked the justices to act \"by the end of this year so that I may act before the end of my term.\" The court is set to hear oral arguments, with the Los Angeles and San Diego district attorneys' offices and the Criminal Justice Legal Foundation opposing the plan.\n\nMarc Klaas, Polly's father, called the decision a \"knife in the back.\" Dan Dow, past president of the state's DA association, called it \"a sickening abuse of power.\" The White House accused Newsom of \"playing politics with public safety.\" Newsom's press office replied on X that \"Not one walks out.\" It then listed President Trump's pardons and signed off with \"Don't lecture us about justice, piggy.\"",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Crime"
+    ],
+    "outrage_score": 8,
+    "source_name": "RealClearPolitics - Homepage",
+    "source_title": "Feds Rush To Stop Gavin Newsom's Mass Murderer Amnesty",
+    "source_url": "https://www.realclearpolitics.com/crime/links/feds-rush-to-stop-gavin-newsoms-mass-murderer-amnesty-2026-12-14",
+    "source_published": "2026-12-14T13:02:09+00:00",
+    "sources": [
+      {
+        "outlet": "RealClearPolitics - Homepage",
+        "title": "Feds Rush To Stop Gavin Newsom's Mass Murderer Amnesty",
+        "url": "https://www.realclearpolitics.com/crime/links/feds-rush-to-stop-gavin-newsoms-mass-murderer-amnesty-2026-12-14"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "Gavin Newsom seeks to clear death row, commutes sentences for hundreds of prisoners",
+        "url": "https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/"
+      },
+      {
+        "outlet": "NBC News",
+        "title": "California Gov. Gavin Newsom plans to commute all death sentences",
+        "url": "https://www.nbcnews.com/news/us-news/california-gov-gavin-newsom-commutes-death-sentences-rcna607727"
+      },
+      {
+        "outlet": "Newsweek",
+        "title": "Newsom Claps Back at Trump Admin Attacks Over California Death Row Changes",
+        "url": "https://www.newsweek.com/gavin-newsom-trump-california-death-row-commutations-12759172"
+      },
+      {
+        "outlet": "KQED",
+        "title": "California Supreme Court Weighs Newsom's Bid to Spare 382 People on Death Row",
+        "url": "https://www.kqed.org/news/12113844/california-supreme-court-weighs-newsoms-bid-to-spare-382-people-on-death-row"
+      }
+    ],
+    "published_at": "2026-12-14T19:10:59+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "8ca08de43d84d6a2",
     "slug": "2026-12-14-plate-expectations-california-bill-would-ban-cops-from-using-license-p",
     "headline": "Plate Expectations: California Bill Would Ban Cops From Using License Plate Readers",
