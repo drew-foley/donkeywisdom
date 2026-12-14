@@ -235,37 +235,72 @@ def triage(items: list[dict], published: list[dict]) -> list[dict]:
     return out[:MAX_CANDIDATES]
 
 
-def fetch_article(url: str) -> tuple[str, str] | None:
+def fetch_article(url: str, quiet: bool = False) -> tuple[str, str] | None:
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=25)
         r.raise_for_status()
     except requests.RequestException as e:
-        log(f"    article fetch failed ({e.__class__.__name__})")
+        if not quiet:
+            log(f"    article fetch failed ({e.__class__.__name__})")
         return None
     text = trafilatura.extract(r.text, include_comments=False, include_tables=False) or ""
-    final_url = r.url
     if len(text) < 600:
-        log("    article text too short / paywalled")
+        if not quiet:
+            log("    article text too short / paywalled")
         return None
-    return text[:30000], final_url
+    return text[:20000], r.url
 
 
-def write_draft(article: str, cand: dict, revise_issues: list[str] | None = None,
+def add_sources(sources: list[dict], found: list[dict], limit: int) -> int:
+    """Download candidate source URLs and append readable ones. Returns count added."""
+    have = {url_key(s["url"]) for s in sources}
+    todo = [f for f in found if f.get("url", "").startswith("http") and url_key(f["url"]) not in have]
+    with ThreadPoolExecutor(4) as ex:
+        results = list(ex.map(lambda f: fetch_article(f["url"], quiet=True), todo[:limit + 2]))
+    added = 0
+    for f, got in zip(todo, results):
+        if not got or added >= limit or url_key(got[1]) in have:
+            continue
+        have.add(url_key(got[1]))
+        sources.append({"id": f"S{len(sources) + 1}", "outlet": f["outlet"], "title": f["title"],
+                        "url": got[1], "text": got[0]})
+        added += 1
+    return added
+
+
+def research(cand: dict, lead_text: str) -> list[dict]:
+    """Optionally find other reports on the same event. Failure is fine."""
+    msg = (f"Lead article: {cand['title']} ({cand['source']})\nURL: {cand['link']}\n"
+           f"Today's date: {datetime.now(timezone.utc):%Y-%m-%d}\n\n"
+           f"Excerpt:\n{lead_text[:3000]}")
+    try:
+        return ask(system=prompts.RESEARCH_SYSTEM, user=msg, effort="low",
+                   schema=prompts.RESEARCH_SCHEMA, web_search=True)["sources"]
+    except (RuntimeError, ValueError, KeyError) as e:
+        log(f"    research skipped ({e})")
+        return []
+
+
+def render_sources(sources: list[dict]) -> str:
+    return "\n\n".join(
+        f'<source id="{s["id"]}" outlet="{s["outlet"]}" url="{s["url"]}">\n'
+        f'Title: {s["title"]}\n\n{s["text"]}\n</source>' for s in sources)
+
+
+def write_draft(sources: list[dict], revise_issues: list[str] | None = None,
                 previous: dict | None = None) -> dict:
-    msg = (f"Source: {cand['source']}\nURL: {cand['link']}\nHeadline: {cand['title']}\n\n"
-           f"<article>\n{article}\n</article>")
+    msg = render_sources(sources)
     if revise_issues:
         msg += (f"\n\nYour previous draft:\n<draft>\n{json.dumps(previous, indent=2, ensure_ascii=False)}\n</draft>\n\n"
                 + prompts.REVISE_INSTRUCTIONS.format(issues="\n".join(f"- {i}" for i in revise_issues)))
     return ask(system=prompts.WRITER_SYSTEM, user=msg, effort="medium", schema=prompts.WRITER_SCHEMA)
 
 
-def fact_check(article: str, cand: dict, draft: dict) -> dict:
+def fact_check(sources: list[dict], draft: dict) -> dict:
     payload = {k: draft[k] for k in ("official_name", "official_title", "party_evidence",
                                      "state", "headline", "dek", "summary", "key_claims")}
-    msg = (f"Source: {cand['source']}\nURL: {cand['link']}\n"
-           f"Today's date: {datetime.now(timezone.utc):%Y-%m-%d}\n\n"
-           f"<article>\n{article}\n</article>\n\n"
+    msg = (f"Today's date: {datetime.now(timezone.utc):%Y-%m-%d}\n\n"
+           f"{render_sources(sources)}\n\n"
            f"<draft>\n{json.dumps(payload, indent=2, ensure_ascii=False)}\n</draft>")
     try:
         result = ask(system=prompts.CHECKER_SYSTEM, user=msg, effort="high",
@@ -273,8 +308,12 @@ def fact_check(article: str, cand: dict, draft: dict) -> dict:
         assert result.get("verdict") in ("pass", "fail")
     except (RuntimeError, AssertionError, ValueError) as e:
         # Fail closed: if we can't get a clear verdict, don't publish.
-        return {"verdict": "fail", "issues": [f"fact-checker error: {e}"]}
+        return {"verdict": "fail", "issues": [f"fact-checker error: {e}"], "extra_sources": []}
     return result
+
+
+MAX_REVISIONS = int(os.environ.get("DW_MAX_REVISIONS", "2"))
+MAX_SOURCES = int(os.environ.get("DW_MAX_SOURCES", "5"))
 
 
 def process(cand: dict) -> dict | None:
@@ -282,9 +321,13 @@ def process(cand: dict) -> dict | None:
     got = fetch_article(cand["link"])
     if not got:
         return None
-    article, final_url = got
+    sources = [{"id": "S1", "outlet": cand["source"], "title": cand["title"],
+                "url": got[1], "text": got[0]}]
 
-    draft = write_draft(article, cand)
+    n = add_sources(sources, research(cand, got[0]), MAX_SOURCES - 1)
+    log(f"    sources: lead + {n} more")
+
+    draft = write_draft(sources)
     if not draft["qualifies"]:
         log(f"    writer rejected: {draft['reject_reason']}")
         return None
@@ -292,19 +335,25 @@ def process(cand: dict) -> dict | None:
         log(f"    outrage {draft['outrage_score']} below threshold")
         return None
 
-    for attempt in (1, 2):
-        verdict = fact_check(article, cand, draft)
+    for attempt in range(1, MAX_REVISIONS + 2):
+        verdict = fact_check(sources, draft)
         if verdict["verdict"] == "pass":
             log(f"    ✓ fact-check passed: {draft['headline']}")
             break
         log(f"    ✗ fact-check failed (attempt {attempt}): {verdict['issues']}")
-        if attempt == 2:
+        if attempt > MAX_REVISIONS:
             return None
-        draft = write_draft(article, cand, verdict["issues"], draft)
+        n = add_sources(sources, verdict.get("extra_sources", []), max(0, MAX_SOURCES + 2 - len(sources)))
+        if n:
+            log(f"    added {n} source(s) from the fact-checker")
+        draft = write_draft(sources, verdict["issues"], draft)
         if not draft["qualifies"]:
             log(f"    writer withdrew after revision: {draft['reject_reason']}")
             return None
 
+    used = set(draft.get("sources_used") or []) | {"S1"}
+    cited = [{"outlet": s["outlet"], "title": s["title"], "url": s["url"]}
+             for s in sources if s["id"] in used]
     now = datetime.now(timezone.utc)
     return {
         "id": url_key(cand["link"]),
@@ -319,8 +368,9 @@ def process(cand: dict) -> dict | None:
         "outrage_score": max(1, min(10, draft["outrage_score"])),
         "source_name": cand["source"],
         "source_title": cand["title"],
-        "source_url": final_url,
+        "source_url": sources[0]["url"],
         "source_published": cand["published"],
+        "sources": cited,
         "published_at": now.isoformat(timespec="seconds"),
         "fact_check": "passed" if attempt == 1 else "passed after revision",
     }

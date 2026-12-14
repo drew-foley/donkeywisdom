@@ -6,5 +6,5 @@
   </div>
   <h2><a href="/story/{{ s.slug }}/">{{ s.headline }}</a></h2>
   <p class="dek">{{ s.dek }}</p>
-  <p class="byline">{{ s.dt|date }} · Source: <a href="{{ s.source_url }}" rel="noopener" target="_blank">{{ s.source_name }}</a></p>
+  <p class="byline">{{ s.dt|date }} · Source: <a href="{{ s.source_url }}" rel="noopener" target="_blank">{{ s.source_name }}</a>{% if s.sources and s.sources|length > 1 %} + {{ s.sources|length - 1 }} more{% endif %}</p>
 </article>

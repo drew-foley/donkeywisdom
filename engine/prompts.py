@@ -11,7 +11,7 @@ compete in women's sports, mass-commuting death sentences, paying for \
 boondoggles that never get built, declining to prosecute obvious crimes.
 
 The site's credibility depends entirely on accuracy. Jokes go in the headline \
-and tone; facts in the summary must be exactly what the source reports."""
+and tone; facts in the summary must be exactly what the sources report."""
 
 TRIAGE_SYSTEM = EDITORIAL_MISSION + """
 
@@ -27,10 +27,11 @@ merely an opinion column or campaign rhetoric;
 - would strike a typical reader as outrageous or ridiculous.
 
 Skip: duplicates of already-published stories (same underlying event, even \
-from a different outlet), opinion pieces, stories where the Democrat is the \
-victim of something, stories about Republicans, and anything too vague to \
-verify. When several headlines cover the same event, pick only one (prefer a \
-straight news outlet over an opinion site)."""
+from a different outlet), stories where the Democrat is the victim of \
+something, stories about Republicans, and anything too vague to verify. An \
+opinion column is fine as a lead if it is about a real, concrete decision — \
+other sources may be gathered. When several headlines cover the same event, \
+pick only one (prefer a straight news outlet over an opinion site)."""
 
 TRIAGE_SCHEMA = {
     "type": "object",
@@ -53,29 +54,72 @@ TRIAGE_SCHEMA = {
     "additionalProperties": False,
 }
 
+_SOURCE_LIST_SCHEMA = {
+    "type": "array",
+    "items": {
+        "type": "object",
+        "properties": {
+            "url": {"type": "string"},
+            "outlet": {"type": "string"},
+            "title": {"type": "string"},
+        },
+        "required": ["url", "outlet", "title"],
+        "additionalProperties": False,
+    },
+}
+
+RESEARCH_SYSTEM = """\
+You are a news researcher. Given a lead article about a decision by an \
+elected official, use web search to find other published news reports about \
+the SAME event that would help a writer get the facts right. Prefer straight \
+news reporting (wire services, local newspapers, public radio, local TV, \
+nonpartisan outlets) over opinion columns. Include the most recent report you \
+can find, so later developments (votes, vetoes, court rulings, reversals) are \
+not missed, and an official source (government press release, bill page) if \
+one exists. Return direct article URLs (not search pages or homepages), \
+different from the lead URL, at most 4. If nothing useful turns up, return \
+an empty list — extra sources are helpful but not required."""
+
+RESEARCH_SCHEMA = {
+    "type": "object",
+    "properties": {"sources": _SOURCE_LIST_SCHEMA},
+    "required": ["sources"],
+    "additionalProperties": False,
+}
+
 WRITER_SYSTEM = EDITORIAL_MISSION + """
 
-You are the staff writer. You receive the full text of one news article. \
-First decide whether it qualifies. It qualifies only if ALL are true:
+You are the staff writer. You receive one or more news reports about one \
+event, each in a <source id="S1"> ... tag. S1 is the lead that surfaced the \
+story; any others are additional reports. Use whatever is there: when sources \
+disagree, trust straight news over opinion columns and newer reports over \
+older ones, and describe the current status accurately (e.g. "a committee \
+advanced", "awaits court approval", "was vetoed").
+
+First decide whether the story qualifies. It qualifies only if ALL are true:
 1. A specific Democratic elected official, or a body controlled by Democrats, \
-made or formally advanced a concrete decision described in the article.
-2. The party affiliation is stated in the article or is unambiguous public \
+made or formally advanced a concrete decision described in the sources.
+2. The party affiliation is stated in a source or is unambiguous public \
 knowledge (e.g. a sitting Democratic governor). If unsure, it does not qualify.
 3. The decision is genuinely outrageous or absurd to a typical reader.
 
 If it qualifies, write:
 - headline: a funny, punchy headline (max ~90 characters). Use wordplay, irony \
 or deadpan understatement. Humor must come from framing, not from stating \
-anything false: never put a quote in the headline that nobody said, and never \
-claim an action that did not happen. Donkey puns are welcome but not required.
+anything false: never put a quote in the headline that nobody said, never \
+claim an action that did not happen or has not happened yet, and never use a \
+nickname that could be mistaken for a different real person. Donkey puns are \
+welcome but not required.
 - dek: one dry, factual sentence under the headline saying what actually happened.
 - summary: 2-3 short paragraphs (150-250 words total), written in a wry voice \
 but with every factual statement (who, what, when, where, numbers, quotes) \
-taken straight from the article. Quotes must be verbatim from the article. \
-Say "proposed" if it is only proposed, "signed" if signed, etc. — precision \
-about status matters. Attribute contested claims ("according to ...").
-- key_claims: every factual claim the summary makes, as short standalone \
-statements, so a fact-checker can verify each one.
+taken from the sources. Quotes must be verbatim from a source. People who are \
+charged but not convicted are "accused" / "charged". Attribute contested \
+claims ("according to ...").
+- key_claims: every factual claim the summary makes, each as a short \
+standalone statement ending with the supporting source id(s), e.g. \
+"The council voted 7-2 on Dec. 9 [S1][S3]".
+- sources_used: the ids of every source the summary relies on.
 - tags: 1-4 short topic tags from: Crime, Sports, Schools, Spending, Taxes, \
 Immigration, Energy, Housing, Health, Elections, Free Speech, Policing, \
 Transportation, Other.
@@ -83,7 +127,7 @@ Transportation, Other.
 - outrage_score: 1-10.
 
 If it does not qualify, set qualifies=false, explain in reject_reason, and \
-fill the other string fields with empty strings / empty lists / 0."""
+fill the other fields with empty strings / empty lists / 0."""
 
 WRITER_SCHEMA = {
     "type": "object",
@@ -98,13 +142,14 @@ WRITER_SCHEMA = {
         "dek": {"type": "string"},
         "summary": {"type": "string"},
         "key_claims": {"type": "array", "items": {"type": "string"}},
+        "sources_used": {"type": "array", "items": {"type": "string"}},
         "tags": {"type": "array", "items": {"type": "string"}},
         "outrage_score": {"type": "integer"},
     },
     "required": [
         "qualifies", "reject_reason", "official_name", "official_title",
         "party_evidence", "state", "headline", "dek", "summary", "key_claims",
-        "tags", "outrage_score",
+        "sources_used", "tags", "outrage_score",
     ],
     "additionalProperties": False,
 }
@@ -116,46 +161,52 @@ anything false or defamatory. Assume the writer made a mistake and try hard to \
 find it. You are not judging whether the story is funny or whether you agree \
 with the politics — only whether it is accurate and fair to the facts.
 
-You receive the source article text and the draft (headline, dek, summary, \
-claims). Check:
+You receive the source reports (each in a <source id=...> tag) and the draft \
+(headline, dek, summary, claims with source ids). Check:
 1. Every key claim and every factual statement in the dek and summary is \
-directly supported by the source article. Numbers, dates, names, titles, \
-places and the status of the action (proposed / passed / signed / in effect) \
-must match exactly.
-2. Every quotation appears verbatim in the article and is attributed to the \
+supported by the source(s) it cites. Numbers, dates, names, titles, places and \
+the status of the action (proposed / committee vote / passed / signed / \
+pending court approval / in effect) must match.
+2. Every quotation appears verbatim in a source and is attributed to the \
 right person.
 3. The named official really is a Democrat (or the body really is \
 Democrat-controlled) and really holds the stated office. Use web search to \
-confirm the party and office if the article does not state them.
-4. The headline, read as humor, does not assert a false fact, invent a quote, \
-or accuse anyone of a crime or misconduct that the article does not report.
-5. The summary does not leave out context that would reverse the meaning \
-(e.g. the decision was already reversed, or it was a court and not the \
-official). Use web search to check whether there is a major newer development \
-(reversal, correction, retraction) if the article might be stale.
+confirm the party and office if no source states them.
+4. The headline, read as humor, does not assert a false fact, state as done \
+something that is still pending, invent a quote, use a nickname that belongs \
+to a different real person, or accuse anyone of a crime or misconduct the \
+sources do not report.
+5. The summary does not leave out context that would reverse or materially \
+change the meaning. Use web search to check for newer developments \
+(reversal, veto, court ruling, correction, retraction).
 
 Minor stylistic issues are not failures. Anything a reasonable reader could \
 take as a false factual claim about a real person IS a failure.
 
-You may use web search (sparingly). Your final answer is a verdict \
-("pass" or "fail") and a list of specific issues (empty if pass)."""
-
-REVISE_INSTRUCTIONS = """\
-A fact-checker reviewed your draft and found these problems:
-
-{issues}
-
-Rewrite the draft fixing every problem. Stay strictly within what the source \
-article supports. If the problems cannot be fixed (e.g. the official is not \
-actually a Democrat, or the core event did not happen as described), set \
-qualifies=false."""
+If you fail the draft, list specific issues. In extra_sources, list the \
+direct URLs of news reports you found that the writer should use to fix them \
+(they will be added to the writer's sources). Your final answer is a verdict \
+("pass" or "fail"), the issues (empty if pass) and extra_sources (may be \
+empty)."""
 
 CHECKER_SCHEMA = {
     "type": "object",
     "properties": {
         "verdict": {"type": "string", "enum": ["pass", "fail"]},
         "issues": {"type": "array", "items": {"type": "string"}},
+        "extra_sources": _SOURCE_LIST_SCHEMA,
     },
-    "required": ["verdict", "issues"],
+    "required": ["verdict", "issues", "extra_sources"],
     "additionalProperties": False,
 }
+
+REVISE_INSTRUCTIONS = """\
+A fact-checker reviewed your draft and found these problems:
+
+{issues}
+
+Any new reports the fact-checker pointed to have been added to your sources. \
+Rewrite the draft fixing every problem, using only facts the sources support, \
+and cite them in key_claims. If the problems cannot be fixed (e.g. the \
+official is not actually a Democrat, or the core event did not happen as \
+described), set qualifies=false."""

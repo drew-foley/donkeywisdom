@@ -20,9 +20,12 @@
   {% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}
   <div class="meter-box">Outrage meter: <span class="meter">{% for i in range(s.outrage_score) %}🫏{% endfor %}</span> {{ s.outrage_score }}/10</div>
   <aside class="source">
-    <strong>Read the full story:</strong>
-    <a href="{{ s.source_url }}" rel="noopener" target="_blank">{{ s.source_title }}</a> — {{ s.source_name }}
-    <div class="fc">✔ Fact-checked against the source ({{ s.fact_check }})</div>
+    {% set srcs = s.sources or [{"outlet": s.source_name, "title": s.source_title, "url": s.source_url}] %}
+    <strong>{{ "Source" if srcs|length == 1 else "Sources" }}:</strong>
+    <ol>
+    {% for src in srcs %}<li><a href="{{ src.url }}" rel="noopener" target="_blank">{{ src.title }}</a> — {{ src.outlet }}</li>
+    {% endfor %}</ol>
+    <div class="fc">✔ Fact-checked against {{ "the source" if srcs|length == 1 else "these sources" }} ({{ s.fact_check }})</div>
   </aside>
 </article>
 {% endblock %}
