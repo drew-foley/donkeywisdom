@@ -1,5 +1,43 @@
 [
   {
+    "id": "7da2ed520ca6c6ca",
+    "slug": "2026-12-15-house-democrats-propose-a-minimum-wage-higher-than-the-median-wage",
+    "headline": "House Democrats Propose a Minimum Wage Higher Than the Median Wage",
+    "dek": "Three House Democrats introduced a bill to raise the federal minimum wage from $7.25 to $25 an hour within two years, and the CBO has not estimated its cost.",
+    "summary": "On Dec. 9, Reps. Troy Carter (D-La.), James Clyburn (D-S.C.) and Bennie Thompson (D-Miss.) introduced the Working Families Living Wage Act. It would raise the federal minimum wage from $7.25 to $25 an hour two years after it becomes law. According to the Bureau of Labor Statistics, the median hourly wage is $24.51, so the \"minimum\" would be higher than what half of American workers now earn. The bill was sent to the House Committee on Education and the Workforce.\n\nThe raise comes in four steps: $15 six months after enactment, then $18.33, $21.67 and $25 at six-month intervals. The cash wage for tipped workers would rise from $2.13 to $7.34, and the youth wage from $4.25 to $14.66. Congress.gov lists no Congressional Budget Office (CBO) cost estimate. For comparison, the CBO estimated in 2023 that a slower climb to just $17 by 2029 would add $46 billion to the deficit over a decade and leave 700,000 fewer people employed. The sponsors said earlier studies show minimum wage increases haven't hurt employment, but their release doesn't name those studies. \"People need a living wage, not a minimum wage,\" Carter said.\n\nThe National Federation of Independent Business wrote to the committee opposing the bill. The group said $25 would be more than 45% above the highest state minimum wage, leaving small businesses \"little choice but to raise prices, scale back benefits they can offer, pause hiring, and/or reduce employee hours.\" Thompson said the phase-in would give small businesses time to adjust. Newsweek reports the bill will likely be difficult to pass.",
+    "official_name": "Rep. Troy Carter (with Reps. James Clyburn and Bennie Thompson)",
+    "official_title": "U.S. Representative, Louisiana's 2nd District",
+    "state": "US",
+    "tags": [
+      "Spending",
+      "Other"
+    ],
+    "outrage_score": 6,
+    "source_name": "www.thecentersquare.com - RSS Results of type article",
+    "source_title": "No cost estimate for bills raising minimum wage to $25",
+    "source_url": "https://www.thecentersquare.com/national/article_8212d377-776d-4632-bd89-3fbe43de13d0.html?a",
+    "source_published": "2026-12-14T22:14:00+00:00",
+    "sources": [
+      {
+        "outlet": "www.thecentersquare.com - RSS Results of type article",
+        "title": "No cost estimate for bills raising minimum wage to $25",
+        "url": "https://www.thecentersquare.com/national/article_8212d377-776d-4632-bd89-3fbe43de13d0.html?a"
+      },
+      {
+        "outlet": "Newsweek",
+        "title": "New bill would raise federal minimum wage to $25 an hour",
+        "url": "https://www.newsweek.com/new-bill-would-raise-federal-minimum-wage-25-hour-12813447"
+      },
+      {
+        "outlet": "Quiver Quantitative",
+        "title": "Representative Troy A. Carter introduces H.R. 11298: Working Families Living Wage Act",
+        "url": "https://www.quiverquant.com/news/Representative+Troy+A.+Carter+introduces+H.R.+11298%3A+Working+Families+Living+Wage+Act"
+      }
+    ],
+    "published_at": "2026-12-15T03:09:27+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "db37009e64af1e44",
     "slug": "2026-12-14-newsom-packs-up-his-office-moves-to-pack-up-death-row-too",
     "headline": "Newsom Packs Up His Office, Moves to Pack Up Death Row Too",
