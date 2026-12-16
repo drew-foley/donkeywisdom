@@ -1,5 +1,48 @@
 [
   {
+    "id": "2ec46c0cd272ed96",
+    "slug": "2026-12-16-california-s-92-million-follow-the-money-website-still-loading-after-1",
+    "headline": "California's $92 Million Follow-the-Money Website Still Loading After 10 Years",
+    "dek": "Secretary of State Shirley Weber's office has pushed the launch of the state's new campaign finance site from Nov. 16 to Feb. 16, 2027, citing unfinished software.",
+    "summary": "California wants you to be able to follow the money in politics. First, follow the money in the website. In 2016, then-Gov. Jerry Brown signed a law to modernize Cal-Access, the state's clunky campaign finance portal. Lawmakers allocated $11.6 million in one-time costs and set a deadline of Dec. 31, 2019. The projected cost is now $92 million, and the site still isn't done.\n\nAfter Shirley Weber took over as secretary of state in 2021, her office reviewed the work so far, scrapped it and started over. According to her office, the earlier version wasn't usable. This year the office sought another $11.8 million. At a May hearing, Democratic Assemblymember Sharon Quirk-Silva asked whether the site would be \"up and operating by November 2026, just a few months away?\" The project's assistant director, John Heinlein, replied: \"Yes.\"\n\nReader, it was not. Shortly before the Nov. 16 deadline, Weber's office moved the launch to Feb. 16, 2027, blaming unfinished software. The state's own project page lists the current status as \"In Development.\" Even the 2016 law's author, former Democratic Sen. Robert Hertzberg, says of the existing site: \"I can't even figure out Cal-Access. It's horrible.\" As for February, he'll believe it when he sees it.",
+    "official_name": "Shirley Weber",
+    "official_title": "California Secretary of State",
+    "state": "CA",
+    "tags": [
+      "Spending",
+      "Elections"
+    ],
+    "outrage_score": 7,
+    "source_name": "CalMatters",
+    "source_title": "California government’s technology troubles will outlive Gavin Newsom’s tenure",
+    "source_url": "https://calmatters.org/commentary/2026/12/technology-adoption-california-government/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "source_published": "2026-12-16T13:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "CalMatters",
+        "title": "California government’s technology troubles will outlive Gavin Newsom’s tenure",
+        "url": "https://calmatters.org/commentary/2026/12/technology-adoption-california-government/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+      },
+      {
+        "outlet": "myMotherLode.com (republished CalMatters/AP report)",
+        "title": "Why it took 10 years and $92 million for California to make a campaign finance website",
+        "url": "https://mymotherlode.com/news/state/11365066/why-it-took-10-years-and-92-million-for-california-to-make-a-campaign-finance-website.html"
+      },
+      {
+        "outlet": "KMPH",
+        "title": "Cal Access website still facing update issues $92 million later",
+        "url": "https://kmph.com/news/waste-watch/cal-access-website-still-facing-update-issues-92-million-later"
+      },
+      {
+        "outlet": "California Secretary of State",
+        "title": "CAL-ACCESS Replacement System (CARS) Go-Live Updates",
+        "url": "https://www.sos.ca.gov/campaign-lobbying/helpful-resources/cal-access-replacement-system-project-cars-updates/cal-access-replacement-system-cars-go-live-updates"
+      }
+    ],
+    "published_at": "2026-12-16T15:09:07+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "ea3f8b80efa47bbe",
     "slug": "2026-12-16-la-mayor-s-day-2-message-to-mixed-status-families-on-federal-housing-a",
     "headline": "LA Mayor's Day 2 Message to Mixed-Status Families on Federal Housing Aid: Don't Budge",
