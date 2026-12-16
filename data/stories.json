@@ -1,5 +1,53 @@
 [
   {
+    "id": "f3eacaf492742db4",
+    "slug": "2026-12-16-hochul-signs-law-making-mandatory-minimums-more-of-a-suggestion",
+    "headline": "Hochul Signs Law Making Mandatory Minimums More of a Suggestion",
+    "dek": "New York Gov. Kathy Hochul signed a law on Nov. 20 that lets judges approve plea deals below state-mandated minimum sentences if prosecutors agree the deal \"is in the interest of justice.\"",
+    "summary": "In New York, \"mandatory\" now comes with a fine-print exception. On Nov. 20, 2026, Gov. Kathy Hochul signed a law that lets judges approve plea deals below the state's mandatory minimum sentences, as long as prosecutors agree the deal \"is in the interest of justice,\" Fox News reports. Supporters say judging cases one by one makes the system fairer. Critics say it opens the door to lighter sentences for violent criminals.\n\nThe timing was bad. Five days later, on Nov. 25, 42-year-old chef Jie Cai \"Jacky\" Liang was beaten on a Brooklyn subway platform while heading home from work. He died nine days later. Three teenagers have been charged. The oldest, 17-year-old Naizaya Gaddist, has been indicted on murder charges, is being prosecuted as an adult, and pleaded not guilty to second-degree murder.\n\nTo be clear, nobody has used the new law in this case. According to Fox News, if prosecutors let Gaddist plead to a lesser charge such as first-degree manslaughter and a judge signed off, he could get less than the 15-year minimum that comes with a second-degree murder conviction. Fox also notes that New York already gave prosecutors more room to bargain with minors before the law was signed. Hochul's office did not immediately respond to Fox's request for comment.",
+    "official_name": "Kathy Hochul",
+    "official_title": "Governor of New York",
+    "state": "NY",
+    "tags": [
+      "Crime",
+      "Policing"
+    ],
+    "outrage_score": 6,
+    "source_name": "Latest Political News on Fox News",
+    "source_title": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
+    "source_url": "https://www.foxnews.com/politics/ny-dems-new-law-reducing-violent-criminal-sentences-signed-days-before-fatal-subway-beating",
+    "source_published": "2026-12-15T19:23:28+00:00",
+    "sources": [
+      {
+        "outlet": "Latest Political News on Fox News",
+        "title": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
+        "url": "https://www.foxnews.com/politics/ny-dems-new-law-reducing-violent-criminal-sentences-signed-days-before-fatal-subway-beating"
+      },
+      {
+        "outlet": "amNY",
+        "title": "Jacky Liang teens' charges upgraded in Brooklyn subway beating",
+        "url": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/"
+      },
+      {
+        "outlet": "amNY",
+        "title": "Jacky Liang murder suspects in Brooklyn Family Court hearing",
+        "url": "https://www.amny.com/police-fire/jacky-liang-murder-suspects-brooklyn-family-court-hearing/"
+      },
+      {
+        "outlet": "FOX 5 New York",
+        "title": "What we know about the 3 teens charged in Jie Cai Liang's death on the subway in Brooklyn",
+        "url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
+      },
+      {
+        "outlet": "KTAR",
+        "title": "2 arrested in NY subway violence that led to death set to appear in family court",
+        "url": "https://ktar.com/national-news/2-arrested-in-ny-subway-violence-that-led-to-death-set-to-appear-in-family-court"
+      }
+    ],
+    "published_at": "2026-12-16T00:09:59+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "86f4f947cecd76b7",
     "slug": "2026-12-15-illinois-migrant-tuition-law-gets-a-sequel-and-so-does-the-lawsuit",
     "headline": "Illinois' Migrant Tuition Law Gets a Sequel, and So Does the Lawsuit",
