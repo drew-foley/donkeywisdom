@@ -1,5 +1,53 @@
 [
   {
+    "id": "f518e49ee9f31a45",
+    "slug": "2026-12-17-nyc-council-schedules-vote-on-amazon-crackdown-just-in-time-for-christ",
+    "headline": "NYC Council Schedules Vote on Amazon Crackdown Just in Time for Christmas",
+    "dek": "The City Council is scheduled to vote Dec. 17 on a Mamdani-backed bill to license and regulate last-mile delivery companies, which Amazon says would push its delivery operations out of the city.",
+    "summary": "Some cities hang lights in December. New York's City Council has scheduled a Dec. 17 vote on the Delivery Protection Act, which Speaker Julie Menin says would make New York the first city in the country to license and regulate delivery companies like Amazon. Mayor Zohran Mamdani backs the bill, sponsored by Democratic Council Member Tiffany Cabán.\n\nAn amended version dropped a requirement that Amazon hire its drivers directly. Amazon could keep using its small-business delivery partners, but it could not prescribe their routes or decide which workers are hired, fired or disciplined. Amazon calls that \"an untenable way for us to operate\" and says that if the bill passes, it will be forced to serve the city \"from surrounding areas instead.\" It warns that more than 40 small delivery businesses and over 5,000 local jobs are at risk, and that it would likely add a fee of up to about $5 per order.\n\nThe council calls the $5 claim false, citing a study it says Amazon funded that found a 15-cent increase \"most realistic.\" Amazon says that figure reflected an earlier version of the bill. Cabán calls Amazon's campaign \"corporate bullying,\" and the mayor's office points to a provision requiring companies to rehire drivers who lose their jobs when partner contracts end. As for the holiday timing, his office notes that the licensing piece wouldn't take effect until a year after signing. So the vote is set for Christmas week's doorstep; the licensing rules, if approved, ship later.",
+    "official_name": "Zohran Mamdani",
+    "official_title": "Mayor of New York City",
+    "state": "NY",
+    "tags": [
+      "Transportation",
+      "Other"
+    ],
+    "outrage_score": 6,
+    "source_name": "Latest Political News on Fox News",
+    "source_title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
+    "source_url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas",
+    "source_published": "2026-12-17T01:48:20+00:00",
+    "sources": [
+      {
+        "outlet": "Latest Political News on Fox News",
+        "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
+        "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
+      },
+      {
+        "outlet": "NBC New York",
+        "title": "NYC to vote on Delivery Protection Act Thursday; Amazon threatens to leave city",
+        "url": "https://www.nbcnewyork.com/news/local/nyc-to-vote-on-delivery-protection-act-thursday-amazon-threatens-to-leave-city/6585632/"
+      },
+      {
+        "outlet": "New York City Council",
+        "title": "New York City Council to Vote on Delivery Protection Act Next Week - Press",
+        "url": "https://council.nyc.gov/press/2026/12/10/3422/"
+      },
+      {
+        "outlet": "New York City Council",
+        "title": "New York City Council Issues Consumer Alert Warning Residents About Amazon’s False Claims About Price Increases - Press",
+        "url": "https://council.nyc.gov/press/2026/12/13/3435/"
+      },
+      {
+        "outlet": "Transport Topics",
+        "title": "Amazon’s NYC driver hiring mandate scrapped in revised bill",
+        "url": "https://www.ttnews.com/articles/amazon-nyc-driver-revised"
+      }
+    ],
+    "published_at": "2026-12-17T03:08:49+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "906f781cc18c96b5",
     "slug": "2026-12-17-ethics-panel-says-cuellar-s-foreign-gifts-came-wrapped-as-family-consu",
     "headline": "Ethics Panel Says Cuellar's Foreign Gifts Came Wrapped as Family Consulting Fees",
