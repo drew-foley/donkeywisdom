@@ -1,5 +1,128 @@
 [
   {
+    "id": "906f781cc18c96b5",
+    "slug": "2026-12-17-ethics-panel-says-cuellar-s-foreign-gifts-came-wrapped-as-family-consu",
+    "headline": "Ethics Panel Says Cuellar's Foreign Gifts Came Wrapped as Family Consulting Fees",
+    "dek": "House ethics investigators recommended censure and a fine for the Texas Democrat over $628,390 in payments to his wife and daughter; he denies wrongdoing, and any punishment is left to the next Congress.",
+    "summary": "Some families get a fruit basket. According to a House Ethics report released Wednesday, Rep. Henry Cuellar (D-Texas) accepted $628,390 in \"impermissible gifts disguised as compensation to his wife and daughter from foreign entities.\" The foreign actors were a Mexican bank and an oil company run by the government of Azerbaijan. Investigators said he \"orchestrated elaborate schemes\" that gave his benefactors \"a unique level of access\" to a sitting member of Congress.\n\nCuellar says the money paid for his wife's legitimate consulting services. Were these gifts? \"My answer is absolutely not,\" he wrote, adding that the fees were \"reasonable.\" The subcommittee did not find substantial evidence that he violated federal bribery laws, which require a quid pro quo. It said he received things of value and took official acts benefiting the foreign interests, but it found no evidence that one was in exchange for the other.\n\nThe subcommittee recommended censure and a fine of more than $600,000. Committee leaders, however, said there is \"insufficient time\" to finish in this Congress, so sanctions fall to the next one. Cuellar and his wife were indicted in 2024 on federal charges including bribery and money laundering. Both denied wrongdoing, and President Trump pardoned them in December 2025, before trial. The pardon covered the criminal case. The ethics homework is still due.",
+    "official_name": "Henry Cuellar",
+    "official_title": "U.S. Representative (D-Texas)",
+    "state": "TX",
+    "tags": [
+      "Other"
+    ],
+    "outrage_score": 8,
+    "source_name": "Washington Examiner",
+    "source_title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
+    "source_url": "https://www.washingtonexaminer.com/policy/finance/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/",
+    "source_published": "2026-12-16T21:01:06+00:00",
+    "sources": [
+      {
+        "outlet": "Washington Examiner",
+        "title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
+        "url": "https://www.washingtonexaminer.com/policy/finance/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/"
+      },
+      {
+        "outlet": "Yahoo News (syndicated)",
+        "title": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
+        "url": "https://www.yahoo.com/news/politics/articles/ethics-panel-finds-rep-cuellar-195350374.html"
+      },
+      {
+        "outlet": "The Hill",
+        "title": "House Ethics Committee finds Henry Cuellar violated House rules by accepting foreign gifts",
+        "url": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/amp/"
+      }
+    ],
+    "published_at": "2026-12-17T00:10:53+00:00",
+    "fact_check": "passed"
+  },
+  {
+    "id": "15e71fd3bb8c57a9",
+    "slug": "2026-12-17-houston-we-have-a-warrant-just-don-t-tell-ice",
+    "headline": "Houston, We Have a Warrant (Just Don't Tell ICE)",
+    "dek": "The Justice Department is suing Houston over Mayor John Whitmire's order barring police from alerting ICE about people with administrative immigration warrants whom they stop and release.",
+    "summary": "Houston police can still discover that the driver they just pulled over has a federal immigration warrant. They just have to keep it to themselves. Under an executive order Democratic Mayor John Whitmire signed Nov. 6, officers may contact ICE about an administrative immigration warrant only when the person is also being arrested for a jailable offense. Otherwise, Police Chief Noe Diaz explained, \"that person receives a citation and goes about their day.\"\n\nThe Justice Department has now sued, arguing the order violates federal law and the Constitution's Supremacy Clause, and wants a judge to block it. According to the DOJ, ICE took custody of 50 people between February and early November after Houston officers called about a database hit. Since the order, the department says, the number is zero. The police union president said his members were \"completely blindsided.\"\n\nAs for the timing, Whitmire signed three days after an election in which Democrats won the governor's race, and he acknowledged the results influenced him. \"I also do this knowing that elections matter,\" he said. He says the order will reduce fear in immigrant communities, and he is standing by it because \"it's working and improving Houston's public safety.\" He also offered a novel defense to the sanctuary label: \"no one can tell me definitively what a sanctuary city is.\" A federal court may soon get a chance to weigh in on the order, if not the definition.",
+    "official_name": "John Whitmire",
+    "official_title": "Mayor of Houston",
+    "state": "TX",
+    "tags": [
+      "Immigration",
+      "Policing"
+    ],
+    "outrage_score": 7,
+    "source_name": "Just The News - Not The Noise",
+    "source_title": "DOJ files lawsuit against Houston over ‘Illegal’ sanctuary policy restricting ICE",
+    "source_url": "https://justthenews.com/government/courts-law/doj-files-lawsuit-against-houston-texas-over-illegal-sanctuary-policy?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators",
+    "source_published": "2026-12-16T00:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "Just The News - Not The Noise",
+        "title": "DOJ files lawsuit against Houston over ‘Illegal’ sanctuary policy restricting ICE",
+        "url": "https://justthenews.com/government/courts-law/doj-files-lawsuit-against-houston-texas-over-illegal-sanctuary-policy?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+      },
+      {
+        "outlet": "U.S. Department of Justice",
+        "title": "Justice Department sues the City of Houston for refusing to notify federal immigration enforcement about illegal aliens",
+        "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about"
+      },
+      {
+        "outlet": "Yahoo News",
+        "title": "City of Houston being sued by DOJ over 'unlawful' ICE policy",
+        "url": "https://www.yahoo.com/news/politics/articles/city-houston-being-sued-doj-174543491.html"
+      },
+      {
+        "outlet": "FOX 26 Houston",
+        "title": "Houston community leaders react to order limiting police, ICE contact",
+        "url": "https://www.fox26houston.com/news/houston-police-ice-contact-limited"
+      }
+    ],
+    "published_at": "2026-12-17T00:08:57+00:00",
+    "fact_check": "passed"
+  },
+  {
+    "id": "d32102a67b9eda93",
+    "slug": "2026-12-17-washington-s-democratic-ag-works-both-sides-of-the-mat-in-girls-wrestl",
+    "headline": "Washington's Democratic AG Works Both Sides of the Mat in Girls' Wrestling Fight",
+    "dek": "Nick Brown's office opposed a teen wrestler's Supreme Court plea to avoid transgender opponents while an outside firm he appointed defends the voter-approved law that would bar such matches.",
+    "summary": "Washington Attorney General Nick Brown, a Democrat, has found a way to be on both sides of a wrestling match. His office opposed high school wrestler Kallie Keeler's emergency request to the U.S. Supreme Court, which turned her down Tuesday. Keeler, who alleges a transgender opponent sexually assaulted her during a match, wanted advance notice of such matchups and the right to sit out without taking a loss. A local prosecutor declined to file charges over the alleged assault, citing insufficient evidence of a crime.\n\nMeanwhile, Brown is responsible for defending Initiative 638, the voter-approved measure barring biological males from girls' school sports. He handed that job to an outside firm, citing his office's ongoing work defending transgender rights. In a Nov. 10 letter, the state argued the new law made it less likely Keeler would face a transgender opponent. Then a judge blocked the law. In a Dec. 4 letter, Brown's office opposed her request anyway.\n\nThe office says its position is consistent: in both cases, it argues, the policy choice belongs to state legislative bodies. Justice Samuel Alito, joined by Justice Clarence Thomas, dissented, writing that Keeler \"is at serious risk of irreparable harm.\" The denial did not settle her lawsuit. A state Supreme Court commissioner is due to consider lifting the block on I-638 on Dec. 23. Until then, the voters' law is pinned.",
+    "official_name": "Nick Brown",
+    "official_title": "Washington Attorney General",
+    "state": "WA",
+    "tags": [
+      "Sports",
+      "Schools"
+    ],
+    "outrage_score": 8,
+    "source_name": "Latest & Breaking News on Fox News",
+    "source_title": "WA AG reveals why he fought wrestler's SCOTUS plea while being tasked to defend 'Save Girls Sports' law",
+    "source_url": "https://www.foxnews.com/outkick-sports/wa-ag-reveals-why-fought-wrestlers-scotus-plea-while-tasked-defend-save-girls-sports-law",
+    "source_published": "2026-12-16T22:59:25+00:00",
+    "sources": [
+      {
+        "outlet": "Latest & Breaking News on Fox News",
+        "title": "WA AG reveals why he fought wrestler's SCOTUS plea while being tasked to defend 'Save Girls Sports' law",
+        "url": "https://www.foxnews.com/outkick-sports/wa-ag-reveals-why-fought-wrestlers-scotus-plea-while-tasked-defend-save-girls-sports-law"
+      },
+      {
+        "outlet": "NBC News",
+        "title": "Supreme Court rejects challenge to Washington state's transgender-inclusive sports policy",
+        "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263"
+      },
+      {
+        "outlet": "The Washington Times",
+        "title": "Supreme Court rebuffs girl wrestler who asked to avoid facing transgender opponents",
+        "url": "https://www.washingtontimes.com/news/2026/dec/15/supreme-court-rebuffs-wrestler-kallie-keeler-who-asked-avoid-facing/"
+      },
+      {
+        "outlet": "FOX 13 Seattle",
+        "title": "Judge blocks WA's I-638: What happens next?",
+        "url": "https://www.fox13seattle.com/news/whats-next-initiative-638"
+      }
+    ],
+    "published_at": "2026-12-17T00:08:07+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "cfab497ab65b29f0",
     "slug": "2026-12-16-true-gripe-oc-democrats-run-john-wayne-out-of-the-airport-for-just-und",
     "headline": "True Gripe: OC Democrats Run John Wayne Out of the Airport for Just Under $1 Million",
