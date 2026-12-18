@@ -1,5 +1,64 @@
 [
   {
+    "id": "b0c2b81852ab6372",
+    "slug": "2026-12-18-newsom-orders-healthcare-for-the-whole-table-slides-the-check-to-becer",
+    "headline": "Newsom Orders Healthcare for the Whole Table, Slides the Check to Becerra",
+    "dek": "California opened Medi-Cal to low-income adults regardless of immigration status, froze new sign-ups for adults without legal status two years later, and now leaves the next governor a projected deficit.",
+    "summary": "In January 2024, California opened Medi-Cal to all low-income residents regardless of immigration status, which CalMatters calls Gov. Gavin Newsom's most ambitious achievement. It allowed 1.4 million adults without legal residency to enroll. Then came the part of the meal where someone looks at the prices. Covering immigrants without legal status added more than $12 billion a year, all of it state money, CalMatters reports, and more of them signed up than anticipated. An October 2025 Legislative Analyst's Office report put the cost of program expansions at \"more than double the initial estimates.\"\n\nAbout a year after finalizing the expansion, and facing a $12 billion shortfall, Newsom proposed freezing enrollment for adults without legal status. Lawmakers agreed, and no new adults without legal status have been able to sign up since Jan. 1, 2026. This month, Democratic Sen. Lena Gonzalez introduced a bill to reopen enrollment in 2028, at an estimated cost of $2 billion to $3 billion. It has not passed.\n\nNewsom's final budget, signed in June, was billed as balanced for two consecutive years. \"Come to California,\" he told anyone doubting that responsibility and ambition can share a balance sheet. By November, the Legislative Analyst's Office was projecting a $2 billion deficit at the end of 2027-28 and annual gaps exceeding $15 billion after that. That's on top of the nearly $30 billion in budget debt the state already carries. Gov.-elect Xavier Becerra's first budget is due Jan. 10. Bon appétit.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Health",
+      "Spending",
+      "Immigration"
+    ],
+    "outrage_score": 7,
+    "source_name": "CalMatters",
+    "source_title": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
+    "source_url": "https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "source_published": "2026-12-18T13:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "CalMatters",
+        "title": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
+        "url": "https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+      },
+      {
+        "outlet": "Palo Alto Online / CalMatters",
+        "title": "Becerra faces a $2 billion budget deficit as potential AI bust looms",
+        "url": "https://www.paloaltoonline.com/calmatters/2026/11/18/becerra-faces-a-2-billion-budget-deficit-as-potential-ai-bust-looms/"
+      },
+      {
+        "outlet": "California Legislative Analyst's Office",
+        "title": "The 2027-28 Budget: California's Fiscal Outlook (November 18, 2026)",
+        "url": "https://lao.ca.gov/Publications/Report/5214"
+      },
+      {
+        "outlet": "ABC7 Los Angeles",
+        "title": "Newsom signs $352B spending plan and reflects on signature policies before he leaves office",
+        "url": "https://abc7.com/post/newsom-signs-352b-spending-plan-reflects-signature-policies-before-he-leaves-office/19421827/"
+      },
+      {
+        "outlet": "LAist",
+        "title": "Newsom's parting gift: a budget that delays California's deep cuts to 2027",
+        "url": "https://laist.com/news/politics/newsoms-parting-gift-a-budget-that-delays-californias-deep-cuts-to-2027"
+      },
+      {
+        "outlet": "KQED",
+        "title": "Democrats Push to Reverse Cuts to Medi-Cal for Immigrants Without Legal Status",
+        "url": "https://www.kqed.org/news/12112997/democrats-push-to-reverse-cuts-to-medi-cal-for-immigrants-without-legal-status"
+      },
+      {
+        "outlet": "LAist",
+        "title": "Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants",
+        "url": "https://laist.com/news/politics/long-beach-lawmaker-introduces-bill-to-reopen-medi-cal-coverage-to-undocumented-immigrants"
+      }
+    ],
+    "published_at": "2026-12-18T21:11:15+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "f32f30cf09b0335c",
     "slug": "2026-12-18-county-board-president-accused-of-taking-government-transparency-into",
     "headline": "County Board President Accused of Taking Government Transparency Into the Men's Room",
