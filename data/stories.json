@@ -1,5 +1,54 @@
 [
   {
+    "id": "7fb878ffe0d0e3fc",
+    "slug": "2026-12-19-nyc-council-votes-to-stop-amazon-from-running-vans-like-the-city-runs",
+    "headline": "NYC Council Votes to Stop Amazon From Running Vans Like the City Runs School Buses",
+    "dek": "The council voted 41-8 to restrict Amazon's control over subcontracted drivers, while the city sets the routes for 52 private school bus companies.",
+    "summary": "The New York City Council has had enough of big outfits that hire contractors and then tell them exactly where to drive. On Thursday it voted 41-8 for the Delivery Protection Act, sponsored by Councilwoman Tiffany Cabán. If Amazon keeps using third-party delivery companies, it could no longer prescribe their routes or decide whom they hire and fire. Cabán said the bill will \"end the corporate subcontractor shell game.\"\n\nAbout that game. The city outsources rides for roughly 150,000 students to 52 private bus companies, whose 17,500 or so workers are not city employees. According to the Department of Education's vendor rules, the city designs the routes, sets the stops and schedules, mandates GPS tracking and bars contractors from changing routes without permission. Three-year contract extensions approved as recently as November 2025 leave that arrangement in place until 2028.\n\nAmazon says the bill will \"put 5,000 people out of work\" and could add up to about $5 per order. Council Speaker Julie Menin disputes the fee, saying the company's own data suggests about 15 cents per delivery. Supporters say the current model lets Amazon dodge liability when drivers are hurt. The bill now goes to Mayor Zohran Mamdani, who has 30 days to act and is widely expected to sign it. The school buses, meanwhile, will keep following the city's directions.",
+    "official_name": "Tiffany Cabán",
+    "official_title": "New York City Council Member (prime sponsor)",
+    "state": "NY",
+    "tags": [
+      "Transportation",
+      "Schools",
+      "Other"
+    ],
+    "outrage_score": 6,
+    "source_name": "Latest Political News on Fox News",
+    "source_title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+    "source_url": "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet",
+    "source_published": "2026-12-17T21:43:44+00:00",
+    "sources": [
+      {
+        "outlet": "Latest Political News on Fox News",
+        "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+        "url": "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet"
+      },
+      {
+        "outlet": "The City Reporter",
+        "title": "New York Approves Landmark Bill Regulating Amazon’s Delivery Operations",
+        "url": "https://www.thecityreporter.nyc/2026/12/17/amazon-council-mamdani-delivery-protection-act/"
+      },
+      {
+        "outlet": "CBS New York",
+        "title": "NYC Council passes Delivery Protection Act that could make Amazon deliveries more expensive",
+        "url": "https://www.cbsnews.com/newyork/news/amazon-delivery-protection-act-nyc-council-vote/"
+      },
+      {
+        "outlet": "ABC7 New York",
+        "title": "NYC Council passes Amazon delivery driver bill, 41-8",
+        "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/"
+      },
+      {
+        "outlet": "CNBC",
+        "title": "NYC Delivery Protection Act vote: What it means for Amazon",
+        "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+      }
+    ],
+    "published_at": "2026-12-19T03:08:22+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "0f64ba1208b8aea8",
     "slug": "2026-12-19-hawaii-gov-signs-speech-law-over-his-own-ag-s-objections-says-aloha-to",
     "headline": "Hawaii Gov Signs Speech Law Over His Own AG's Objections, Says Aloha to an Injunction",
