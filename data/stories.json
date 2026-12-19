@@ -1,5 +1,81 @@
 [
   {
+    "id": "eeb17f625a06a4d8",
+    "slug": "2026-12-19-san-francisco-declares-a-rent-emergency-recruits-a-second-party-planne",
+    "headline": "San Francisco Declares a Rent Emergency, Recruits a Second Party Planner",
+    "dek": "Mayor Daniel Lurie's administration is recruiting a second official to oversee parades and festivals as the city heads toward missing a state housing deadline.",
+    "summary": "San Francisco's median advertised rent for a two-bedroom hit $6,260 a month in November, up 28.3% in a year and the highest among the nation's 100 largest cities, according to Zumper. The city completed just 525 new homes through October. Mayor Daniel Lurie's administration, meanwhile, is recruiting a large special events manager, a newly created position reporting to the existing director of large special events. The New York Post reports that one person traditionally handled the job.\n\nLurie has also opposed a plan to add hundreds of apartments at a Marina District Safeway, even after the developer shortened the towers. City planners gave it final approval last month anyway, under a state streamlining law, and opponents are now in court. The city has permitted roughly 7,000 homes since 2023, against 29,049 required by Jan. 31. Missing that mark would force additional housing reforms under state oversight.\n\nLurie blames \"politicians who spent decades making it easier to block housing than to build it,\" and points to his rezoning plan, streamlined permitting and a rent emergency package. Of the six ordinances in that package, he has signed five, which generally make it harder to remove tenants and expand support for renters facing eviction. Laura Foote of YIMBY Action was unmoved: \"At least in like bread and circuses, there was bread. This is becoming the all-circuses approach.\"",
+    "official_name": "Daniel Lurie",
+    "official_title": "Mayor of San Francisco",
+    "state": "CA",
+    "tags": [
+      "Housing",
+      "Spending"
+    ],
+    "outrage_score": 6,
+    "source_name": "Politics – Latest US Political News & Headlines | New York Post",
+    "source_title": "San Francisco power players turn on golden boy mayor as scathing report card on his housing record revealed",
+    "source_url": "https://nypost.com/2026/12/18/us-news/san-francisco-mayor-under-fire-over-housing-crisis/",
+    "source_published": "2026-12-18T13:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "Politics – Latest US Political News & Headlines | New York Post",
+        "title": "San Francisco power players turn on golden boy mayor as scathing report card on his housing record revealed",
+        "url": "https://nypost.com/2026/12/18/us-news/san-francisco-mayor-under-fire-over-housing-crisis/"
+      },
+      {
+        "outlet": "San Francisco Chronicle",
+        "title": "Daniel Lurie says he wants to make S.F. more affordable. It’s one of his biggest vulnerabilities",
+        "url": "https://www.sfchronicle.com/sf/article/mayor-lurie-affordability-crisis-housing-22573181.php"
+      }
+    ],
+    "published_at": "2026-12-19T15:10:17+00:00",
+    "fact_check": "passed"
+  },
+  {
+    "id": "0f5b670205f41e3b",
+    "slug": "2026-12-19-newsom-orders-state-workers-back-to-their-desks-his-calendar-remains-f",
+    "headline": "Newsom Orders State Workers Back to Their Desks; His Calendar Remains Fully Remote",
+    "dek": "California's four-day in-office mandate took effect July 1, a month when the governor's own official calendar listed no events on 12 non-holiday weekdays.",
+    "summary": "On July 1, Gov. Gavin Newsom's mandate requiring California state employees to work in person at least four days a week took effect, covering roughly 108,000 workers. The governor's own calendar that day listed one hour of unspecified \"work time,\" while traveling by car. Carpool lane status was not disclosed.\n\nAccording to a California Post analysis of his official calendars, Newsom had no official events on 32 non-holiday weekdays in the first eight months of 2026, including 12 in July. On July 21 he defended the mandate, likening one remote day a week to a three-day weekend: \"Four years ago that would have been a triumph. Now, it's some burden.\" The next day he was out of state, and his calendar stayed empty for 12 consecutive days. His office says the calendar is \"not a complete record of what the governor has done,\" and that \"no one works harder than Governor Newsom.\"\n\nNewsom argues that in-person work fosters collaboration and accountability. He moved forward despite a state audit that concluded telework could save California as much as $225 million a year. Even Texas Gov. Greg Abbott, a Republican, walked back his own remote-work ban after a survey found telework didn't curb productivity. California's largest state worker union has filed an unfair labor practice complaint. It may want to check the calendar before requesting a meeting.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Spending",
+      "Other"
+    ],
+    "outrage_score": 6,
+    "source_name": "Politics – Latest US Political News & Headlines | New York Post",
+    "source_title": "True scale of ultra-lazy Gavin Newsom’s last year as governor revealed",
+    "source_url": "https://nypost.com/2026/12/19/us-news/gavin-newsoms-2026-work-calendar-revealed-in-analysis/",
+    "source_published": "2026-12-19T13:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "Politics – Latest US Political News & Headlines | New York Post",
+        "title": "True scale of ultra-lazy Gavin Newsom’s last year as governor revealed",
+        "url": "https://nypost.com/2026/12/19/us-news/gavin-newsoms-2026-work-calendar-revealed-in-analysis/"
+      },
+      {
+        "outlet": "The Express Gazette",
+        "title": "Newsom's official calendar was empty on 32 workdays in 2026, analysis finds",
+        "url": "https://www.express-gazette.com/us-politics/newsom-s-official-calendar-was-empty-on-32-workdays-in-2026-analysis-finds-298176"
+      },
+      {
+        "outlet": "CapRadio",
+        "title": "California's state workers protest as return to office mandate takes effect",
+        "url": "https://www.capradio.org/articles/2026/07/01/californias-state-workers-protest-as-return-to-office-mandate-takes-effect/"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "CalMatters report on Newsom's return-to-office mandate (July 2026)",
+        "url": "https://calmatters.org/politics/2026/07/newsom-return-to-office-states/"
+      }
+    ],
+    "published_at": "2026-12-19T15:08:21+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "4ec274b03a106ae1",
     "slug": "2026-12-19-houston-mayor-limits-police-calls-to-ice-still-unsure-what-a-sanctuary",
     "headline": "Houston Mayor Limits Police Calls to ICE, Still Unsure What a Sanctuary City Is",
