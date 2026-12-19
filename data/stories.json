@@ -1,5 +1,48 @@
 [
   {
+    "id": "4aad5e8ecee5be01",
+    "slug": "2026-12-19-facing-a-4-billion-hole-washington-s-governor-proposes-defunding-the-a",
+    "headline": "Facing a $4 Billion Hole, Washington's Governor Proposes Defunding the Audits",
+    "dek": "Gov. Bob Ferguson's proposed budget would permanently defund a voter-approved performance audit program and halve a working families tax credit for one year.",
+    "summary": "Washington Gov. Bob Ferguson, a Democrat, unveiled an operating budget of roughly $82.3 billion on Friday, with about $1.7 billion in cuts to help close a projected $4 billion gap in fiscal year 2028. Among the savings: permanently defunding a voter-approved program that audits government performance. State Auditor Pat McCarthy was not charmed, saying the proposal \"seizes on a financial crisis as an opportunity for state agencies to escape outside scrutiny.\"\n\nThen there's the Working Families Tax Credit, which Ferguson would cut by 50% for one year. Part of his pitch for the state's new \"millionaires tax\" was that it would help expand that credit to more households. The tax isn't expected to bring in revenue until 2029, and it still faces a court challenge. So the expansion pitch arrives, for now, as a half-off sale. Not everything is on a diet: Ferguson also proposed $114 million for EV chargers, split across the separate transportation and capital budgets, and $130 million for ferry terminal electrification.\n\nFerguson says \"there are no easy reductions in that budget,\" and he is keeping his no-new-taxes vow in this proposal. In 2025, he said \"we're not going to tax our way out of this thing,\" then approved some $9.4 billion in new taxes. Nothing is final: the Legislature convenes Jan. 11 and will write its own budgets. Asked whether he'd veto tax increases from fellow Democrats, Ferguson replied, \"I'm not going to play that game.\"",
+    "official_name": "Bob Ferguson",
+    "official_title": "Governor of Washington",
+    "state": "WA",
+    "tags": [
+      "Spending",
+      "Taxes"
+    ],
+    "outrage_score": 6,
+    "source_name": "www.thecentersquare.com - RSS Results of type article",
+    "source_title": "Ferguson unveils $82.3B budget with $1.7B in cuts, drawing pushback",
+    "source_url": "https://www.thecentersquare.com/washington/article_68b38a0b-4992-4505-9121-d924e25dea56.html?a",
+    "source_published": "2026-12-19T01:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "www.thecentersquare.com - RSS Results of type article",
+        "title": "Ferguson unveils $82.3B budget with $1.7B in cuts, drawing pushback",
+        "url": "https://www.thecentersquare.com/washington/article_68b38a0b-4992-4505-9121-d924e25dea56.html?a"
+      },
+      {
+        "outlet": "KOMO News",
+        "title": "Gov. Ferguson pitches no new taxes budget, $1.7b in cuts",
+        "url": "https://komonews.com/news/local/gov-ferguson-washington-state-budget-pitches-no-new-taxes-budget-17b-in-cuts"
+      },
+      {
+        "outlet": "Yahoo News (syndicated)",
+        "title": "Gov. Bob Ferguson pitches $83 billion budget: ‘There are no easy reductions’",
+        "url": "https://www.yahoo.com/news/politics/articles/gov-bob-ferguson-pitches-83-232549063.html"
+      },
+      {
+        "outlet": "KHQ",
+        "title": "Ferguson proposes Washington budget cuts, says help comes in 2029",
+        "url": "https://www.khq.com/news/ferguson-proposes-washington-budget-cuts-says-help-comes-in-2029/article_399ff5d9-9fe9-4d75-854d-ac5cad91b5f6.html"
+      }
+    ],
+    "published_at": "2026-12-19T06:10:37+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "7fb878ffe0d0e3fc",
     "slug": "2026-12-19-nyc-council-votes-to-stop-amazon-from-running-vans-like-the-city-runs",
     "headline": "NYC Council Votes to Stop Amazon From Running Vans Like the City Runs School Buses",
