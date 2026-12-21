@@ -1,5 +1,38 @@
 [
   {
+    "id": "fe1d3ecfd05d804a",
+    "slug": "2026-12-21-newsom-s-mental-health-measure-delivers-a-breakthrough-fewer-mental-he",
+    "headline": "Newsom's Mental Health Measure Delivers a Breakthrough: Fewer Mental Health Services",
+    "dek": "Gov. Gavin Newsom's 2024 Proposition 1 changed how counties may spend mental health money, and NAMI chapters across California are now cutting staff and programs as a result.",
+    "summary": "In 2024, Gov. Gavin Newsom told Californians that Proposition 1 would \"help California make good on promises made decades ago.\" Some of those promises now come with layoffs. The measure, which passed narrowly, requires counties to spend 30% of the mental health money they get from the state's millionaire tax on housing. According to CalMatters, National Alliance on Mental Illness chapters around the state are now going through drastic staff layoffs, program closures and budget cuts.\n\nNAMI Orange County lost all of its county funding, and its budget fell from $15 million to $2 million. Volunteers now staff its warm line 12 hours a day and can answer only a third of the 10,000 calls it gets each month. NAMI San Diego and Imperial Counties went from 163 staff to 87 after three rounds of layoffs. San Diego County canceled 21 contracts, which cost programs such as a suicide prevention initiative for middle and high schoolers and a support line for veterans their funding. NAMI Solano County lost $324,000.\n\nHere's the twist: NAMI California urged the public to vote for the measure. CEO Jessica Wilson said the Newsom administration asked what it would take to win her group's support, and she was assured that safeguards would protect NAMI affiliates' funding. \"It's just frustrating when the administration used NAMI to move this forward and we're kind of getting the negative end of the stick,\" she said.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Health",
+      "Spending"
+    ],
+    "outrage_score": 6,
+    "source_name": "CalMatters",
+    "source_title": "On-the-ground mental health services lose funding in fallout from Newsom ballot measure",
+    "source_url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "source_published": "2026-12-21T13:05:00+00:00",
+    "sources": [
+      {
+        "outlet": "CalMatters",
+        "title": "On-the-ground mental health services lose funding in fallout from Newsom ballot measure",
+        "url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+      },
+      {
+        "outlet": "Voice of San Diego",
+        "title": "Proposition 1 reforms force county to cancel behavioral health contracts",
+        "url": "https://voiceofsandiego.org/2025/12/16/proposition-1-reforms-force-county-to-cancel-behavioral-health-contracts/"
+      }
+    ],
+    "published_at": "2026-12-21T15:08:25+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "de17eee55eccc6b5",
     "slug": "2026-12-21-subscribe-rage-nyc-democrats-who-shop-on-amazon-pass-bill-cracking-dow",
     "headline": "Subscribe & Rage: NYC Democrats Who Shop on Amazon Pass Bill Cracking Down on Amazon",
