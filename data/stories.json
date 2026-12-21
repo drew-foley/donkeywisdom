@@ -1,5 +1,53 @@
 [
   {
+    "id": "de17eee55eccc6b5",
+    "slug": "2026-12-21-subscribe-rage-nyc-democrats-who-shop-on-amazon-pass-bill-cracking-dow",
+    "headline": "Subscribe & Rage: NYC Democrats Who Shop on Amazon Pass Bill Cracking Down on Amazon",
+    "dek": "The City Council voted 41-8 for new Amazon delivery rules backed by Mayor Mamdani, whose campaign made 51 purchases from the retailer.",
+    "summary": "The New York City Council voted 41-8 on Thursday, Dec. 17, to pass the Delivery Protection Act, which requires operators of certain last-mile facilities to get a city license and lets Amazon keep its delivery contractors only if it gives up control over their routes, hiring and firing. Mayor Zohran Mamdani, who promised to sign it, declared that delivery workers and their neighbors \"beat Jeff Bezos.\"\n\nBezos may console himself with the receipts. According to campaign finance records reviewed by the New York Post, Mamdani's mayoral campaign made 51 Amazon purchases totaling more than $7,000. Nineteen council members who co-sponsored the bill also bought products on Amazon or used its web service, the Post reported. Councilman Justin Sanchez's purchases included more than $200 for a popcorn machine and bags, Councilwoman Amanda Farias spent $160 on Halloween candy, and Councilman Harvey Epstein picked up a $108.86 mini refrigerator. \"It's total hypocrisy,\" said Councilman Frank Morano, a Republican who voted no, of politicians who enjoy Amazon's convenience while legislating to make it pricier. In fairness, lead sponsor Tiffany Cabán made no Amazon purchases from her campaign account.\n\nAmazon says the bill could add up to $5 per order and cost about 5,000 jobs. The Council disputes the $5 figure, citing an Amazon-funded study of an earlier version that projected a 15-cent increase in average delivery costs per package. Supporters say the bill will bolster workers' rights and road safety.",
+    "official_name": "Zohran Mamdani",
+    "official_title": "Mayor of New York City",
+    "state": "NY",
+    "tags": [
+      "Other",
+      "Transportation"
+    ],
+    "outrage_score": 6,
+    "source_name": "Politics – Latest US Political News & Headlines | New York Post",
+    "source_title": "Mamdani, AOC, other Dems publicly railed against Amazon while using retail giant for campaigns",
+    "source_url": "https://nypost.com/2026/12/20/us-news/mamdani-aoc-other-dems-publicly-railed-against-amazon-while-using-retail-giant-for-campaigns/",
+    "source_published": "2026-12-21T00:18:43+00:00",
+    "sources": [
+      {
+        "outlet": "Politics – Latest US Political News & Headlines | New York Post",
+        "title": "Mamdani, AOC, other Dems publicly railed against Amazon while using retail giant for campaigns",
+        "url": "https://nypost.com/2026/12/20/us-news/mamdani-aoc-other-dems-publicly-railed-against-amazon-while-using-retail-giant-for-campaigns/"
+      },
+      {
+        "outlet": "Gothamist",
+        "title": "NYC Council votes to overhaul Amazon's delivery model, defying threats of price hikes",
+        "url": "https://gothamist.com/news/nyc-council-votes-to-overhaul-amazons-delivery-model-defying-threats-of-price-hikes"
+      },
+      {
+        "outlet": "CNBC",
+        "title": "NYC Delivery Protection Act vote: What it means for Amazon",
+        "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
+        "url": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html"
+      },
+      {
+        "outlet": "intro.nyc",
+        "title": "Int 0518-2026 Requiring the licensing of last-mile facility operators.",
+        "url": "https://intro.nyc/0518-2026+"
+      }
+    ],
+    "published_at": "2026-12-21T03:09:28+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "f5d2aec4ca7c3c2b",
     "slug": "2026-12-20-california-bill-offers-up-to-2k-a-month-in-rent-help-legal-status-not",
     "headline": "California Bill Offers Up to $2K a Month in Rent Help, Legal Status Not Required",
