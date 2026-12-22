@@ -1,5 +1,42 @@
 [
   {
+    "id": "f0e90851e218ed5f",
+    "slug": "2026-12-22-l-a-council-spelled-out-its-word-ban-judge-spelled-out-the-first-amend",
+    "headline": "L.A. Council Spelled Out Its Word Ban; Judge Spelled Out the First Amendment",
+    "dek": "A federal judge ruled against the Los Angeles City Council's ban on two slurs during public comment. The council had used the rule to throw out a resident who was criticizing the ban itself.",
+    "summary": "On July 30, 2025, the Los Angeles City Council adopted Council Rule 7, a ban on the N-word and the C-word during public comment. Council President Marqueece Harris-Dawson introduced the motion. To be thorough, the rule spells out the forbidden words letter by letter, defining one as \"'c' followed by 'u' followed by 'n' followed by 't.'\" It also bans \"variations,\" including words made by adding \"-ish,\" \"-y,\" \"-ly\" or \"-ing.\" The ban applies even when a speaker uses the words \"to express a non-offensive, non-vulgar viewpoint.\" Asked whether more restrictions could follow, Harris-Dawson answered, \"Absolutely.\"\n\nResident Stacey Segarra-Bohlinger objected to the ban by singing parody songs about it at two meetings in late 2025, using the C-word. She stayed on topic and within her time. After a warning at the first meeting, she was removed at the second and, according to the court, kept out of six meetings over the next two days.\n\nOn Dec. 21, U.S. District Judge Mark Scarsi found that she is likely to win her First Amendment claim. Under Ninth Circuit precedent, a council can remove a speaker only for actual disruption, and \"Actual disruption means actual disruption.\" The judge also noted that the rule bans two words, even in \"quotation, parody, and criticism of the rule itself,\" while leaving \"countless other slurs\" alone. That made it hard to argue the rule was really about disruption. The FIRE and First Amendment Coalition lawyers who represent her called the city's theory \"a heckler's veto.\"",
+    "official_name": "Marqueece Harris-Dawson (and the Los Angeles City Council)",
+    "official_title": "President, Los Angeles City Council",
+    "state": "CA",
+    "tags": [
+      "Free Speech"
+    ],
+    "outrage_score": 6,
+    "source_name": "Reason.com",
+    "source_title": "L.A. City Council Slur Ban Struck Down on First Amendment Grounds",
+    "source_url": "https://reason.com/volokh/2026/12/21/l-a-city-council-slur-ban-struck-down-on-first-amendment-grounds/",
+    "source_published": "2026-12-22T00:58:43+00:00",
+    "sources": [
+      {
+        "outlet": "Reason.com",
+        "title": "L.A. City Council Slur Ban Struck Down on First Amendment Grounds",
+        "url": "https://reason.com/volokh/2026/12/21/l-a-city-council-slur-ban-struck-down-on-first-amendment-grounds/"
+      },
+      {
+        "outlet": "FIRE",
+        "title": "Censorship never stops with just two words",
+        "url": "https://www.fire.org/news/censorship-never-stops-just-two-words"
+      },
+      {
+        "outlet": "NBC Los Angeles",
+        "title": "1st Amendment groups threaten litigation over LA Council's word ban",
+        "url": "https://www.nbclosangeles.com/news/local/la-city-council-word-ban-first-amendment-groups/3921105/"
+      }
+    ],
+    "published_at": "2026-12-22T03:08:57+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "c0abee8d56aedad4",
     "slug": "2026-12-21-second-year-same-script-johnson-s-head-tax-dies-then-aldermen-table-hi",
     "headline": "Second Year, Same Script: Johnson's Head Tax Dies, Then Aldermen Table His Budget 22-12",
