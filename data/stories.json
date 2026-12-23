@@ -1,5 +1,86 @@
 [
   {
+    "id": "320297701ae8569a",
+    "slug": "2026-12-23-spanberger-tries-to-unsubscribe-virginia-from-school-scholarships-feds",
+    "headline": "Spanberger Tries to Unsubscribe Virginia From School Scholarships; Feds Say No Take-Backs",
+    "dek": "Virginia Gov. Abigail Spanberger says the state won't finish enrolling in the federal scholarship tax credit her predecessor signed it up for. Federal officials say she can't back out, and Education Secretary Linda McMahon is urging her to reconsider before the Jan. 1 deadline.",
+    "summary": "Here is the deal Virginia is turning down. Starting Jan. 1, 2027, taxpayers can claim a federal tax credit of up to $1,700 for donating to nonprofit scholarship-granting organizations. Those groups pay for K-12 costs such as private school tuition, tutoring and school supplies. Virginians can still claim the credit by giving to groups in states that opted in, but only students in participating states can get the scholarships. Ballotpedia says the program \"will not affect state budgets.\"\n\nFormer Gov. Glenn Youngkin, a Republican, filed the opt-in form days before he left office. In November, Spanberger's administration said it would not finish the job: it won't submit the required list of scholarship groups and will let the election lapse. Treasury Secretary Scott Bessent says Virginia is legally required to submit the list, and Education Week reports that IRS officials say Spanberger can't reverse Youngkin's decision. Her spokesperson told 7News the governor \"will not depend on an untested program that relies on donations to an array of scholarship-granting organizations.\"\n\nMeanwhile, Democratic governors in New York, New Jersey, Connecticut and Pennsylvania have all opted in. Education Secretary Linda McMahon wrote to Spanberger, Arizona's Katie Hobbs and Illinois' JB Pritzker: \"Staying out will not keep your residents from giving.\" Jorge Elorza of Democrats for Education Reform said Virginia is leaving at least $5.1 billion a year on the table.",
+    "official_name": "Abigail Spanberger",
+    "official_title": "Governor of Virginia",
+    "state": "VA",
+    "tags": [
+      "Schools",
+      "Taxes"
+    ],
+    "outrage_score": 6,
+    "source_name": "Latest & Breaking News on Fox News",
+    "source_title": "Democratic governors split as McMahon pushes holdout states on federal scholarship tax credit program",
+    "source_url": "https://www.foxnews.com/media/linda-mcmahon-presses-democratic-governors-arizona-virginia-illinois-join-school-choice-program",
+    "source_published": "2026-12-23T19:53:17+00:00",
+    "sources": [
+      {
+        "outlet": "Latest & Breaking News on Fox News",
+        "title": "Democratic governors split as McMahon pushes holdout states on federal scholarship tax credit program",
+        "url": "https://www.foxnews.com/media/linda-mcmahon-presses-democratic-governors-arizona-virginia-illinois-join-school-choice-program"
+      },
+      {
+        "outlet": "Education Week",
+        "title": "Two More Out, One More In: Democrats Continue to Split on Federal School Choice",
+        "url": "https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12"
+      },
+      {
+        "outlet": "WSET",
+        "title": "Pressure mounting on Gov. Spanberger to opt into federal scholarship tax credit program",
+        "url": "https://wset.com/news/local/pressure-mounting-on-gov-spanberger-to-opt-into-federal-scholarship-tax-credit-program"
+      },
+      {
+        "outlet": "Ballotpedia",
+        "title": "State participation in the Federal Scholarship Tax Credit",
+        "url": "https://ballotpedia.org/State_participation_in_the_federal_K-12_education_tax_credit_program"
+      }
+    ],
+    "published_at": "2026-12-23T21:10:44+00:00",
+    "fact_check": "passed"
+  },
+  {
+    "id": "e3f3847e125d4190",
+    "slug": "2026-12-23-newsom-touts-tens-and-tens-of-miles-of-track-rails-still-somewhere-in",
+    "headline": "Newsom Touts 'Tens and Tens of Miles of Track'; Rails Still Somewhere in Colorado",
+    "dek": "Gov. Gavin Newsom said California has laid \"tens and tens of miles of track\" for high-speed rail, and a day later his own office said the steel rails haven't arrived yet.",
+    "summary": "At a state budget news conference on Dec. 22, Gov. Gavin Newsom gave an update on California's bullet train: \"We've laid, we've laid tens and tens of miles of track,\" he said. \"So it's happening.\" The next day his own office put out a press release with a more modest count. According to the governor's office, crews have installed 1.5 miles of ballast and concrete ties and 4.3 miles of cable troughs. The steel rails themselves are being made in Pueblo, Colo., and are not expected in California until early 2027.\n\nThe rail authority had said for months that track-laying would start by the end of the year. According to two authority employees who spoke to CalMatters, no track will be laid in 2026. One of them said the contractor, Utah-based A&K Railroad Materials, missed an end-of-November delivery deadline because it is having trouble welding the rails and making sure they are safe. Board member Henry Perea asked, \"What kind of ribbon would we be cutting if we don't have any rail?\"\n\nThrough October 2026 the state had spent about $16.2 billion on the program, according to a December expenditure report. Estimates for finishing the full system range from $126 billion to $231 billion. Newsom secured $1 billion a year in state funding for the project, and he leaves office in January.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Transportation",
+      "Spending"
+    ],
+    "outrage_score": 7,
+    "source_name": "Politics – Latest US Political News & Headlines | New York Post",
+    "source_title": "Gavin Newsom bizarrely claims ‘tens and tens of miles of track’ have been laid in troubled California High-Speed Rail project",
+    "source_url": "https://nypost.com/2026/12/23/us-news/gavin-newsom-walks-back-california-high-speed-rail-progress-claims/",
+    "source_published": "2026-12-23T18:37:34+00:00",
+    "sources": [
+      {
+        "outlet": "Politics – Latest US Political News & Headlines | New York Post",
+        "title": "Gavin Newsom bizarrely claims ‘tens and tens of miles of track’ have been laid in troubled California High-Speed Rail project",
+        "url": "https://nypost.com/2026/12/23/us-news/gavin-newsom-walks-back-california-high-speed-rail-progress-claims/"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "California high-speed rail won't meet target to lay track this year",
+        "url": "https://calmatters.org/politics/2026/12/california-high-speed-rail-track-end-of-year/"
+      },
+      {
+        "outlet": "Newsweek",
+        "title": "California spent $16B on a bullet train. Where is it?",
+        "url": "https://www.newsweek.com/california-spent-16b-on-a-bullet-train-where-is-it-12843365"
+      }
+    ],
+    "published_at": "2026-12-23T21:08:56+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "a5ed025fd20884c6",
     "slug": "2026-12-23-connecticut-told-ice-to-unmask-a-federal-judge-told-connecticut-to-hol",
     "headline": "Connecticut Told ICE to Unmask. A Federal Judge Told Connecticut to Hold That Thought.",
