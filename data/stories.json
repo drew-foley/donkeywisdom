@@ -1,5 +1,62 @@
 [
   {
+    "id": "a5a0a1e69684daca",
+    "slug": "2026-12-23-minnesota-child-welfare-law-gives-some-kids-active-efforts-others-mere",
+    "headline": "Minnesota Child Welfare Law Gives Some Kids 'Active' Efforts, Others Merely 'Reasonable'",
+    "dek": "A 2024 Minnesota law that sets a higher family-preservation standard for children from certain groups takes effect statewide Jan. 1, 2027, starting with Black, Native American and Latino children. A judge struck down its county pilot in 2025, and a conservative legal group has filed a federal civil rights complaint against it.",
+    "summary": "In 2024, Minnesota's DFL trifecta passed the African American Family Preservation and Child Welfare Disproportionality Act and Gov. Tim Walz signed it. House DFLers say it had \"overwhelming bipartisan support.\" Under the act, social workers must make \"active efforts\" to keep families together when a child comes from a group that is overrepresented in foster care. Everyone else gets the lower \"reasonable efforts\" standard. The statute covers disability and low-income status too, but the state is phasing in eligibility. According to the Department of Children, Youth, and Families, from January 2027 only Black, American Indian/Alaska Native and Hispanic/Latino children qualify. The state assessed white and Asian/Pacific Islander children and found they did not meet the definition. Other groups could become eligible starting in 2029.\n\nThe first test run did not go well. A pilot in Hennepin and Ramsey counties started in January 2025 and at first covered 30% of eligible cases. In December 2025, Judge Matthew Frank ruled that this phase-in violated equal protection, writing that it \"discriminates on the basis of race and the randomness of geography and timing.\" He agreed with plaintiff Mariah Banks, a Black mother whose case was not selected, that the phase-in was unconstitutional. He denied her request to have the protections applied to her own family. He also signaled that the full law could be vulnerable.\n\nIn 2026, Republicans killed Agbaje's follow-up bill, HF4125, on a party-line vote, and Democrats blocked a GOP bill to delay the law to 2028 on a 7-7 vote. America First Legal has now filed a Title VI complaint with HHS. No investigation has been reported.",
+    "official_name": "Minnesota Legislature (DFL trifecta, 2024 session); Gov. Tim Walz; bill author Rep. Esther Agbaje (DFL-Minneapolis)",
+    "official_title": "State legislature; Governor; State Representative",
+    "state": "MN",
+    "tags": [
+      "Other"
+    ],
+    "outrage_score": 6,
+    "source_name": "Just The News - Not The Noise",
+    "source_title": "Legal group challenges Minnesota child welfare law, arguing it discriminates against whites, others",
+    "source_url": "https://justthenews.com/government/courts-law/legal-group-challenges-minnesota-child-welfare-law-arguing-it-discriminates?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators",
+    "source_published": "2026-12-23T00:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "Just The News - Not The Noise",
+        "title": "Legal group challenges Minnesota child welfare law, arguing it discriminates against whites, others",
+        "url": "https://justthenews.com/government/courts-law/legal-group-challenges-minnesota-child-welfare-law-arguing-it-discriminates?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+      },
+      {
+        "outlet": "American Experiment",
+        "title": "Early implementation of Minnesota law to limit foster care removals based on race ruled unconstitutional",
+        "url": "https://www.americanexperiment.org/early-implementation-of-minnesota-law-to-limit-foster-care-removals-based-on-race-ruled-unconstitutional/"
+      },
+      {
+        "outlet": "The Imprint",
+        "title": "Roll-Out of MN Child Welfare Reform Ruled Unconstitutional",
+        "url": "https://imprintnews.org/top-stories/roll-out-of-landmark-minnesota-child-welfare-reform-ruled-unconstitutional/269396"
+      },
+      {
+        "outlet": "MPR News",
+        "title": "New law will transform the child welfare system for many kids of color starting Jan. 1",
+        "url": "https://www.mprnews.org/story/2026/12/14/new-law-will-transform-the-child-welfare-system-for-many-kids-of-color-starting-jan-1"
+      },
+      {
+        "outlet": "Alpha News",
+        "title": "'A race-based hierarchy': Legal group challenges Minnesota child welfare law",
+        "url": "https://alphanews.org/a-race-based-hierarchy-legal-group-challenges-minnesota-child-welfare-law/"
+      },
+      {
+        "outlet": "Minnesota House of Representatives",
+        "title": "Rep. Esther Agbaje denounces GOP attempt to delay African American Family Preservation and Child Welfare Disproportionality Act",
+        "url": "https://www.house.mn.gov/members/Profile/News/15551/41464"
+      },
+      {
+        "outlet": "The Imprint",
+        "title": "Rollout Will be Gradual for Minnesota's Family Preservation Act",
+        "url": "https://imprintnews.org/top-stories/rollout-will-be-gradual-for-minnesotas-family-preservation-act/278298"
+      }
+    ],
+    "published_at": "2026-12-23T15:14:00+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "324095b193b7d479",
     "slug": "2026-12-23-moore-or-less-accurate-governor-s-old-army-boss-disputes-his-combat-st",
     "headline": "Moore or Less Accurate: Governor's Old Army Boss Disputes His Combat Stories",
