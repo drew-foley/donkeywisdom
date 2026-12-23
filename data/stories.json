@@ -1,5 +1,58 @@
 [
   {
+    "id": "a5ed025fd20884c6",
+    "slug": "2026-12-23-connecticut-told-ice-to-unmask-a-federal-judge-told-connecticut-to-hol",
+    "headline": "Connecticut Told ICE to Unmask. A Federal Judge Told Connecticut to Hold That Thought.",
+    "dek": "A federal judge has blocked key parts of a Connecticut law, signed by Gov. Ned Lamont, that banned masks for federal immigration agents and let a state inspector general prosecute them, ruling those parts likely violate the Supremacy Clause.",
+    "summary": "On May 4, 2026, Gov. Ned Lamont signed Senate Bill 397, \"An Act Concerning Democracy and Government Accountability,\" better known as the \"ICE Bill.\" Democratic lawmakers had passed it. The law tried to make it a misdemeanor for federal officers to wear a mask \"while interacting with the public.\" It also told the state inspector general to investigate federal agents' use of deadly force and, if that force was unjustified, to prosecute them. Republicans warned it was unconstitutional. The Justice Department sued in May.\n\nOn Nov. 20, U.S. District Judge Vernon Oliver, a Biden appointee, issued a preliminary injunction against the mask provision and three inspector-general sections. He found they likely violate the Supremacy Clause and said the DOJ was likely to win. News12 reports the ruling also covered the ID requirement. Still standing: limits on civil immigration arrests at places like schools and houses of worship, and a section letting people sue federal agents in state court. According to Just the News, those are now targets of a separate DOJ complaint.\n\nIn May, Attorney General William Tong vowed, \"We will vigorously defend the law.\" After the ruling, his office said it was \"reviewing the decision and evaluating next steps.\" Lamont's office said it was \"disappointed.\" Rep. Steven Stafstrom, a key backer, said he feared the ruling \"leaves Connecticut less safe.\" State GOP senators had a different reaction: \"Lo and behold, a federal judge right here in CT agrees with what we had warned about.\"",
+    "official_name": "Ned Lamont",
+    "official_title": "Governor of Connecticut",
+    "state": "CT",
+    "tags": [
+      "Immigration",
+      "Policing"
+    ],
+    "outrage_score": 6,
+    "source_name": "Just The News - Not The Noise",
+    "source_title": "Justice Department sues Connecticut over laws restricting federal immigration enforcement",
+    "source_url": "https://justthenews.com/government/courts-law/justice-department-sues-connecticut-over-laws-restricting-federal-immigration?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators",
+    "source_published": "2026-12-23T00:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "Just The News - Not The Noise",
+        "title": "Justice Department sues Connecticut over laws restricting federal immigration enforcement",
+        "url": "https://justthenews.com/government/courts-law/justice-department-sues-connecticut-over-laws-restricting-federal-immigration?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+      },
+      {
+        "outlet": "News12",
+        "title": "Department of Justice files lawsuit against Connecticut and state officials over legislation restricting ICE",
+        "url": "https://connecticut.news12.com/2026/05/15/department-of-justice-files-lawsuit-against-connecticut-and-state-officials-over-legislation-restricting-ice/3zA57p9GDnz0SlkinjVToM"
+      },
+      {
+        "outlet": "WTIC/Audacy",
+        "title": "US DOJ sues CT top officials over the so-called ICE bill",
+        "url": "https://www.audacy.com/wtic/news/local/us-doj-sues-ct-top-officials-over-the-so-called-ice-bill"
+      },
+      {
+        "outlet": "CT Mirror",
+        "title": "CT Mirror report on DOJ lawsuit",
+        "url": "https://ctmirror.org/2026/05/18/us-justice-dept-sues-ct-over-law-banning-masks-requiring-id-for-ice/"
+      },
+      {
+        "outlet": "CT Mirror",
+        "title": "Federal judge blocks CT law that sought to regulate ICE agents",
+        "url": "https://ctmirror.org/2026/11/20/federal-judge-blocks-ct-law-that-sought-to-regulate-ice-agents/"
+      },
+      {
+        "outlet": "News12 Connecticut",
+        "title": "Federal judge blocks Connecticut's sweeping new law restricting ICE agents",
+        "url": "https://connecticut.news12.com/2026/11/20/federal-judge-blocks-connecticuts-sweeping-new-law-restricting-ice-agents/idJdQHWa8lsPUxtz8hu25"
+      }
+    ],
+    "published_at": "2026-12-23T18:09:35+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "a5a0a1e69684daca",
     "slug": "2026-12-23-minnesota-child-welfare-law-gives-some-kids-active-efforts-others-mere",
     "headline": "Minnesota Child Welfare Law Gives Some Kids 'Active' Efforts, Others Merely 'Reasonable'",
