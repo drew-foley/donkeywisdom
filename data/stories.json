@@ -1,5 +1,57 @@
 [
   {
+    "id": "7e40f82c868ede2d",
+    "slug": "2026-12-24-newsom-credits-the-pope-for-his-death-row-bid-state-supreme-court-with",
+    "headline": "Newsom Credits the Pope for His Death Row Bid; State Supreme Court Withholds Its Blessing",
+    "dek": "Gov. Gavin Newsom says a 2024 talk with Pope Francis inspired his push to commute all 548 California death sentences. Most of those commutations stalled after a 3-2 state Supreme Court vote, one short of the four needed.",
+    "summary": "On Nov. 5, Gov. Gavin Newsom announced he was commuting the death sentences of all 548 people on California's death row. The Death Penalty Information Center calls it the largest mass clemency in U.S. history. \"State-sanctioned killing is incompatible with California's values,\" he wrote.\n\nHigher powers aside, the California Supreme Court isn't sold. State law requires four justices to approve commutations for the 382 inmates with multiple felony convictions. Chief Justice Patricia Guerrero told Newsom the vote stood at 3-2. Only five justices voted. One seat sat empty for more than a year because Newsom waited to fill it, and Justice Kelli Evans, who used to work for Newsom, recused herself. Newsom has asked the court to seat temporary justices or wait for his nominee, Darrell Steinberg, whose confirmation hearing is Dec. 28. He says he will commute the other 166 sentences in January.\n\nMeanwhile Newsom, who is Catholic, told the Associated Press that a 2024 conversation with Pope Francis helped persuade him to go beyond his 2019 moratorium. Victims' families weren't moved. Emily Carranza, cousin of 8-year-old victim Gabriel Fernandez, asked why his faith \"does not appear to carry the same weight in his position on abortion.\" Tami Alexander, wife of former NFL player Kermit Alexander, said, \"So I guess we know what Jesus would do.\" Marc Klaas, whose daughter Polly was murdered, called Newsom \"a proven liar.\" The California Catholic Conference backed the commutations.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Crime"
+    ],
+    "outrage_score": 8,
+    "source_name": "Politics – Latest US Political News & Headlines | New York Post",
+    "source_title": "Families of murder victims blast Gavin Newsom’s pope-inspired death row decision: ‘We know what Jesus would do’",
+    "source_url": "https://nypost.com/2026/12/23/us-news/gavin-newsom-slammed-for-citing-pope-in-mass-commutations/",
+    "source_published": "2026-12-23T23:40:58+00:00",
+    "sources": [
+      {
+        "outlet": "Politics – Latest US Political News & Headlines | New York Post",
+        "title": "Families of murder victims blast Gavin Newsom’s pope-inspired death row decision: ‘We know what Jesus would do’",
+        "url": "https://nypost.com/2026/12/23/us-news/gavin-newsom-slammed-for-citing-pope-in-mass-commutations/"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "Gavin Newsom seeks to clear death row, commutes sentences for hundreds of prisoners",
+        "url": "https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/"
+      },
+      {
+        "outlet": "Death Penalty Information Center",
+        "title": "Governor Gavin Newsom Grants Largest Mass Commutation in U.S. History to Death-Sentenced Prisoners in California",
+        "url": "https://deathpenaltyinfo.org/news/governor-gavin-newsom-grants-largest-mass-commutation-in-u-s-history-to-death-sentenced-prisoners-in-california"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "'Everyone has egg on their face': Newsom's death penalty options narrow at Supreme Court",
+        "url": "https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/"
+      },
+      {
+        "outlet": "CalMatters (via Palo Alto Online)",
+        "title": "Newsom asks Supreme Court to add 2 justices to break stalemate over death penalty cases",
+        "url": "https://www.paloaltoonline.com/calmatters/2026/12/17/newsom-asks-supreme-court-to-add-2-justices-to-break-stalemate-over-death-penalty-cases/"
+      },
+      {
+        "outlet": "KQED",
+        "title": "Newsom 'Hopeful' That State Supreme Court Will Approve Death Penalty Commutations",
+        "url": "https://www.kqed.org:443/news/12115605/newsom-hopeful-that-state-supreme-court-will-approve-death-penalty-commutations"
+      }
+    ],
+    "published_at": "2026-12-24T00:09:30+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "320297701ae8569a",
     "slug": "2026-12-23-spanberger-tries-to-unsubscribe-virginia-from-school-scholarships-feds",
     "headline": "Spanberger Tries to Unsubscribe Virginia From School Scholarships; Feds Say No Take-Backs",
