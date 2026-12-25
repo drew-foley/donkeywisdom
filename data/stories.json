@@ -1,5 +1,38 @@
 [
   {
+    "id": "c75bda144101b01e",
+    "slug": "2026-12-25-pittsburgh-fixes-its-rainy-day-fund-problem-by-changing-how-dry-the-la",
+    "headline": "Pittsburgh Fixes Its Rainy-Day Fund Problem by Changing How Dry the Law Lets It Get",
+    "dek": "Pittsburgh's all-Democratic City Council voted 6-3 for a 2027 budget that takes about $30 million from reserves and cuts pension funding. To make the budget legal, the council changed the city's required minimum reserve balance.",
+    "summary": "Pittsburgh City Council, which the Post-Gazette calls \"the all-Democratic body,\" voted 6-3 on Thursday to approve Mayor Corey O'Connor's budget of more than $870 million. It has no tax hike and no layoffs. Instead, it plans to take nearly $30 million out of the city's savings. The reserve will drop so low in the coming years that the council had to change the law requiring a minimum balance just to make the budget legal. Projections now show the savings could run dry by 2030, a year sooner than earlier forecasts, partly because of $35 million in police raises over five years.\n\nThe plan also cuts pension funding by $10 million a year through 2031. The pension board and City Controller Rachael Heisler opposed the cut. Heisler called the budget \"irresponsible and unsustainable\" and pointed to \"a five-year forecast that shows a bankrupt Pittsburgh.\"\n\nFinance chair Erika Strassburger, who voted yes, said the council was \"making the best of a really bad situation.\" On Monday she introduced a bill to make up for the pension cut later. It would raise the parking-tax money sent to the pension fund by 5% each year from 2032 through 2036. Firefighters union president Ralph Sicuro said that without the fix, \"the fund will suffer over $50 million loss.\" The bill has been introduced but not passed.",
+    "official_name": "Pittsburgh City Council (Finance Chair Erika Strassburger)",
+    "official_title": "City Council (all-Democratic body); Councilwoman and finance committee chair",
+    "state": "PA",
+    "tags": [
+      "Spending",
+      "Taxes"
+    ],
+    "outrage_score": 6,
+    "source_name": "www.thecentersquare.com - RSS Results of type article",
+    "source_title": "Proposed bill increases Pittsburgh pension funding once $50M cut ends",
+    "source_url": "https://www.thecentersquare.com/pennsylvania/article_a3532502-2522-4324-8ae1-1bb191599abc.html?a",
+    "source_published": "2026-12-23T19:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "www.thecentersquare.com - RSS Results of type article",
+        "title": "Proposed bill increases Pittsburgh pension funding once $50M cut ends",
+        "url": "https://www.thecentersquare.com/pennsylvania/article_a3532502-2522-4324-8ae1-1bb191599abc.html?a"
+      },
+      {
+        "outlet": "Pittsburgh Post-Gazette",
+        "title": "Pittsburgh City Council approves 2027 budget",
+        "url": "https://www.post-gazette.com/politics/local/pittsburgh-2027-budget-5AXZIV7COFAE5JU4VU7QZVVXIQ/"
+      }
+    ],
+    "published_at": "2026-12-25T12:08:42+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "18a2ef610277abb7",
     "slug": "2026-12-24-council-overrides-frey-s-veto-layoff-notices-land-on-the-police-reform",
     "headline": "Council Overrides Frey's Veto; Layoff Notices Land on the Police Reform Team",
