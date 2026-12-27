@@ -1,5 +1,49 @@
 [
   {
+    "id": "f229c1e0336c0002",
+    "slug": "2026-12-27-ex-oakland-mayor-convicted-after-partner-s-no-show-job-finally-showed",
+    "headline": "Ex-Oakland Mayor Convicted After Partner's No-Show Job Finally Showed Up — in Court",
+    "dek": "On Dec. 22 a federal jury convicted former Oakland Mayor Sheng Thao on all six bribery and fraud counts. The case centered on a pay-to-play scheme involving the city's recycling contractor.",
+    "summary": "On Dec. 22 a federal jury found former Oakland Mayor Sheng Thao guilty on all six counts: conspiracy to commit bribery, bribery involving federal funds, conspiracy to commit honest services fraud, honest services mail fraud and two counts of honest services wire fraud. Her former partner Andre Jones and businessmen David and Andy Duong were also convicted. The Oaklandside reports she is the first mayor in Oakland history convicted of bribery.\n\nProsecutors say Thao promised the Duongs that Oakland would buy housing units from their company, Evolutionary Homes. She also promised to extend the city's contract with their recycling firm, California Waste Solutions, and to appoint officials they picked. In return, the Duongs paid for a $75,000 negative mailer campaign against her opponents. They also paid Jones $95,000 for what prosecutors called a no-show job, with $300,000 promised in total. According to PJ Media, the city never actually bought the homes or extended the contract, which, it turns out, is not a defense.\n\nThao faces up to 95 years in prison. No sentencing date has been set. In November 2024 Oakland voters had already recalled her, making her the first Oakland mayor removed from office. Her lawyer, Jeffrey Tsai, said, \"We are very disappointed with the result tonight,\" and attorneys for all four defendants said they plan to appeal. A defense motion to dismiss the case is still pending.",
+    "official_name": "Sheng Thao",
+    "official_title": "Former Mayor of Oakland",
+    "state": "CA",
+    "tags": [
+      "Crime",
+      "Spending",
+      "Housing"
+    ],
+    "outrage_score": 8,
+    "source_name": "PJ Media",
+    "source_title": "Oakland's Ex-Mayor Was Convicted. What Did a $95,000 No-Show Job Buy?",
+    "source_url": "https://pjmedia.com/david-manney/2026/12/26/oaklands-ex-mayor-was-convicted-what-did-a-95000-no-show-job-buy-n4960815",
+    "source_published": "2026-12-27T01:43:00+00:00",
+    "sources": [
+      {
+        "outlet": "PJ Media",
+        "title": "Oakland's Ex-Mayor Was Convicted. What Did a $95,000 No-Show Job Buy?",
+        "url": "https://pjmedia.com/david-manney/2026/12/26/oaklands-ex-mayor-was-convicted-what-did-a-95000-no-show-job-buy-n4960815"
+      },
+      {
+        "outlet": "The Oaklandside",
+        "title": "Guilty: Sheng Thao convicted of bribery in Oakland",
+        "url": "https://oaklandside.org/2026/12/22/thao-trial-verdict-duongs-jones-oakland-corruption/"
+      },
+      {
+        "outlet": "KTVU",
+        "title": "Sheng Thao found guilty on all 6 counts in Oakland corruption trial",
+        "url": "https://www.ktvu.com/news/jury-reaches-verdict-corruption-trial-ex-oakland-mayor-sheng-thao"
+      },
+      {
+        "outlet": "ABC7 San Francisco",
+        "title": "Former Oakland Mayor Sheng Thao, Andre Jones, David and Andy Duong found guilty in federal bribery trial",
+        "url": "https://abc7news.com/post/jury-reaches-verdict-ex-oakland-mayor-sheng-thao-bribery-corruption-trial/20162341/"
+      }
+    ],
+    "published_at": "2026-12-27T03:09:14+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "e0852846c5b740e8",
     "slug": "2026-12-26-bass-s-most-strict-ethics-reforms-ever-now-come-with-a-complaint-numbe",
     "headline": "Bass's 'Most Strict Ethics Reforms Ever' Now Come With a Complaint Number",
