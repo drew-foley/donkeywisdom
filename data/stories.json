@@ -1,5 +1,53 @@
 [
   {
+    "id": "bdf2093bffafae5f",
+    "slug": "2026-12-29-california-throws-down-the-glove-at-ice-and-legal-experts-expect-a-sho",
+    "headline": "California Throws Down the Glove at ICE, and Legal Experts Expect a Short Circuit",
+    "dek": "Gov. Gavin Newsom signed AB 2760, which bans federal, state and local officers from using electric shock gloves starting Jan. 1, even though legal experts say the state likely can't regulate federal agents.",
+    "summary": "Starting Jan. 1, California bans federal immigration agents and state and local police from using Taser-like electric shock gloves. Gov. Gavin Newsom signed Assembly Bill 2760 in September. The law came after ICE awarded Kentucky-based Compliant Technologies a $16.7 million contract for 6,000 pairs of the devices. The ban runs until 2030, and the state Justice Department must report on the gloves' safety by 2029.\n\nThere is one wrinkle. Legal scholars quoted in the coverage say California probably has no power to tell federal agents how to arm themselves. \"The state has very limited, if any, powers in dictating to the federal government how its officers are armed,\" said UC Davis professor emeritus Kevin Johnson. Courts already ruled against California's earlier laws aimed at masked federal agents. Bill author Assemblymember LaShae Sharp-Collins, who used a last-minute \"gut and amend\" to move the bill, isn't worried. \"It could be challenged, that's fine,\" she said. According to CalMatters, she called the bill more about messaging than anything else.\n\nLocal police lose the tool too. Law enforcement groups broadly opposed the ban. Sacramento Sheriff Jim Cooper, himself a Democrat, said it \"really makes no sense.\" He added: \"When the federal government does something, the state Legislature wants to ban it. They're making our job harder.\"",
+    "official_name": "Gavin Newsom; LaShae Sharp-Collins",
+    "official_title": "Governor of California; California Assemblymember (San Diego), author of AB 2760",
+    "state": "CA",
+    "tags": [
+      "Immigration",
+      "Policing"
+    ],
+    "outrage_score": 6,
+    "source_name": "CalMatters",
+    "source_title": "A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?",
+    "source_url": "https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "source_published": "2026-12-29T13:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "CalMatters",
+        "title": "A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?",
+        "url": "https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+      },
+      {
+        "outlet": "PBS NewsHour (AP)",
+        "title": "Newsom signs California law banning officers from using gloves that deliver electric shocks",
+        "url": "https://www.pbs.org/newshour/nation/newsom-signs-california-law-banning-officers-from-using-gloves-that-deliver-electric-shocks"
+      },
+      {
+        "outlet": "NBC Bay Area",
+        "title": "New California law bans officers from using gloves that deliver electric shocks",
+        "url": "https://www.nbcbayarea.com/news/california/new-california-law-bans-officers-gloves-electric-shocks/4150204/"
+      },
+      {
+        "outlet": "KPBS",
+        "title": "California Democrats race to ban electric shock gloves before ICE buys them",
+        "url": "https://www.kpbs.org/news/public-safety/2026/08/28/california-democrats-race-to-ban-electric-shock-gloves-before-ice-buys-them"
+      },
+      {
+        "outlet": "CalMatters",
+        "title": "California ICE electric shock gloves (August 2026)",
+        "url": "https://calmatters.org/politics/2026/08/california-ice-electric-shock-gloves/"
+      }
+    ],
+    "published_at": "2026-12-29T15:08:23+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "40ab5a3d5191877d",
     "slug": "2026-12-29-california-s-prison-gender-law-came-with-a-pregnancy-faq-that-should-v",
     "headline": "California's Prison Gender Law Came With a Pregnancy FAQ. That Should've Been the Hint.",
