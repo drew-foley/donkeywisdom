@@ -1,5 +1,63 @@
 [
   {
+    "id": "ea08cb3bfea7e7f1",
+    "slug": "2026-12-30-measure-twice-cut-never-wa-dem-regrets-exempting-timber-tax-break-from",
+    "headline": "Measure Twice, Cut Never: WA Dem Regrets Exempting Timber Tax Break From Performance Review",
+    "dek": "A 2019 bill sponsored by Democrat Mike Chapman extended a timber tax break to 2045 and exempted it from a tax performance statement. Nippon Dynawave, whose Longview tank failure killed 11 workers, claimed that break, and Chapman now says the exemption was a mistake.",
+    "summary": "In 2016, a Washington citizens commission questioned whether a reduced business and occupation tax rate for the timber industry was actually working. It recommended that lawmakers review and clarify the break. In 2019, lawmakers instead passed House Bill 1324, sponsored by then-Rep. Mike Chapman, D-Port Angeles. The bill extended the break to 2045 and exempted it from a \"tax performance statement,\" the tool meant to measure whether a tax break does what it was designed to do. The final version passed the House 94-0 and the Senate 40-9.\n\nOne company that claimed the timber break was Nippon Dynawave Packaging Co. State Department of Revenue data show it received more than $41 million from three state tax breaks between 2018 and 2025. A corroded chemical tank ruptured at its Longview mill on May 26, killing 11 workers. State regulators found the company kept the tank running for 43 weeks after receiving a report that its walls were below the minimum safe thickness. Combined state penalties and cost recovery total $10,138,127. On Dec. 14, the company appealed all 75 Labor & Industries violations. L&I says it will refer the case for potential criminal prosecution.\n\nSeven years later, the regrets are coming in. Chapman, now a state senator, wrote that the performance statement \"clearly it should have been included,\" and that \"it's highly unlikely I would have sponsored or supported this legislation.\" Senate Majority Leader Jamie Pedersen, D-Seattle, put it more briefly: \"We shouldn't have done that.\"",
+    "official_name": "Mike Chapman",
+    "official_title": "Washington State Senator (sponsored HB 1324 in 2019 as a state representative)",
+    "state": "WA",
+    "tags": [
+      "Taxes",
+      "Spending"
+    ],
+    "outrage_score": 6,
+    "source_name": "The Seattle Times Local Politics – The Seattle Times",
+    "source_title": "Company at heart of WA mill disaster netted millions in state tax benefits",
+    "source_url": "https://www.seattletimes.com/seattle-news/politics/company-at-heart-of-wa-mill-disaster-netted-millions-in-state-tax-benefits/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_politics",
+    "source_published": "2026-12-30T18:00:00+00:00",
+    "sources": [
+      {
+        "outlet": "The Seattle Times Local Politics – The Seattle Times",
+        "title": "Company at heart of WA mill disaster netted millions in state tax benefits",
+        "url": "https://www.seattletimes.com/seattle-news/politics/company-at-heart-of-wa-mill-disaster-netted-millions-in-state-tax-benefits/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_politics"
+      },
+      {
+        "outlet": "Washington State Department of Labor & Industries",
+        "title": "Nippon Dynawave faces $10 million in state penalties, costs related to deadly tank failure",
+        "url": "https://lni.wa.gov/news-events/article/26-21"
+      },
+      {
+        "outlet": "Insurance Journal",
+        "title": "Nippon Dynawave penalties over Longview tank failure",
+        "url": "https://www.insurancejournal.com/news/west/2026/11/23/893332.htm"
+      },
+      {
+        "outlet": "KATU",
+        "title": "Nippon Dynawave fined over $10 million for deadly Longview tank collapse",
+        "url": "https://katu.com/news/local/washington-investigators-release-findings-from-nippon-dynawave-tank-collapse-dynawave-longview-kelso-state-11-deaths-may-2026-united-states-chemical-safety-board-cowlitz-county-rupture-investigation"
+      },
+      {
+        "outlet": "Washington State Legislature",
+        "title": "Certification of Enrollment, E3SHB 1324 (Senate 40-9, House 94-0)",
+        "url": "https://lawfilesext.leg.wa.gov/Biennium/2019-20/Htm/Bills/Session%20Laws/House/1324-S3.SL.htm"
+      },
+      {
+        "outlet": "OPB",
+        "title": "Nippon Dynawave appeals record-setting state fines over deadly Longview paper mill disaster",
+        "url": "https://www.opb.org/article/2026/12/16/nippon-dynawave-appeals-state-fines/"
+      },
+      {
+        "outlet": "The Spokesman-Review",
+        "title": "Mill challenges state evidence, record $9M fine in deadly tank rupture",
+        "url": "https://www.spokesman.com/stories/2026/dec/17/mill-challenges-state-evidence-record-9m-fine-in-d/"
+      }
+    ],
+    "published_at": "2026-12-30T18:09:44+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "e6ffbbc343a3d313",
     "slug": "2026-12-30-hochul-vetoes-gestating-parent-bill-not-for-being-weird-but-for-being",
     "headline": "Hochul Vetoes 'Gestating Parent' Bill — Not for Being Weird, but for Being Inconsistent",
