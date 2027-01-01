@@ -1,5 +1,52 @@
 [
   {
+    "id": "a86bfbeb6e180acd",
+    "slug": "2027-01-01-court-blocks-newsom-s-plan-to-spare-all-548-on-death-row-so-he-settles",
+    "headline": "Court Blocks Newsom's Plan to Spare All 548 on Death Row, So He Settles for 167",
+    "dek": "After the California Supreme Court refused to back his bid to commute 382 death sentences, Gov. Gavin Newsom commuted 167 others to life without parole.",
+    "summary": "Gov. Gavin Newsom has days left in office, and he planned to spend them commuting the sentences of all 548 people on California's death row, the largest in the country. The state Constitution didn't fully cooperate. For the 382 inmates convicted of more than one felony, the governor needs four state Supreme Court justices to recommend clemency. On New Year's Eve the court said no: three justices voted yes, two voted no, and two Newsom appointees recused themselves.\n\nChief Justice Patricia Guerrero and Justice Carol Corrigan wrote that the plan \"would countermand the will of the voters.\" Voters upheld the death penalty at the ballot box in 2012 and 2016. They added that the court is \"not a mere rubber stamp.\"\n\nNewsom took his consolation prize anyway. He commuted 167 single-felony death sentences to life without parole (some outlets put the number at 166). He also aimed a parting shot at the court: \"the Chief Justice must live with the consequences of allowing a court minority to determine the outcome of this decision.\" Los Angeles County District Attorney Nathan Hochman had argued against the plan in court, saying that \"What Governor Newsom has effectively done is trump the rule of law.\" Incoming Democratic Gov. Xavier Becerra has said he will keep the state's moratorium on executions in place. California hasn't executed anyone since 2006.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Crime"
+    ],
+    "outrage_score": 8,
+    "source_name": "www.thecentersquare.com - RSS Results of type article",
+    "source_title": "Court rules against Newsom on commuting death sentences",
+    "source_url": "https://www.thecentersquare.com/california/article_ed607938-6ba9-41e2-8150-89936273607b.html?a",
+    "source_published": "2027-01-01T07:40:00+00:00",
+    "sources": [
+      {
+        "outlet": "www.thecentersquare.com - RSS Results of type article",
+        "title": "Court rules against Newsom on commuting death sentences",
+        "url": "https://www.thecentersquare.com/california/article_ed607938-6ba9-41e2-8150-89936273607b.html?a"
+      },
+      {
+        "outlet": "NBC News",
+        "title": "California Supreme Court rejects Newsom's request to commute all death sentences",
+        "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317"
+      },
+      {
+        "outlet": "CBS News",
+        "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+        "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+      },
+      {
+        "outlet": "KCRA",
+        "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+        "url": "https://www.kcra.com/article/california-supreme-court-denies-newsom-death-row-commutations/74825684"
+      },
+      {
+        "outlet": "MyNewsLA",
+        "title": "CA High Court Blocks Commutation of Hundreds of Death Sentences",
+        "url": "https://mynewsla.com/crime/2026/12/31/ca-high-court-blocks-commutation-of-hundreds-of-death-sentences-2/"
+      }
+    ],
+    "published_at": "2027-01-01T12:08:36+00:00",
+    "fact_check": "passed"
+  },
+  {
     "id": "ce843be85a9f8a11",
     "slug": "2027-01-01-even-the-ninth-circuit-thinks-newsom-s-school-gender-law-likely-trampl",
     "headline": "Even the Ninth Circuit Thinks Newsom's School Gender Law Likely Tramples Parents' Rights",
