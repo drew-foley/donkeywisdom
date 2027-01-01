@@ -1,5 +1,43 @@
 [
   {
+    "id": "ce843be85a9f8a11",
+    "slug": "2027-01-01-even-the-ninth-circuit-thinks-newsom-s-school-gender-law-likely-trampl",
+    "headline": "Even the Ninth Circuit Thinks Newsom's School Gender Law Likely Tramples Parents' Rights",
+    "dek": "On Thursday, a divided Ninth Circuit panel blocked California from enforcing AB 1955, its law on disclosing students' gender identity to parents, against seven parents who sued, finding the law likely violated their constitutional rights.",
+    "summary": "It takes a special kind of law to lose a parental-rights fight in the Ninth Circuit, but California managed it. On Thursday, December 31, a three-judge panel ruled 2-1 to block enforcement of AB 1955 against seven parents who sued. The panel found the law likely violated their constitutional rights and that they showed likely irreparable harm. Gov. Gavin Newsom signed the law, known as the SAFETY Act, in July 2024. It bars school districts from requiring staff to tell parents about a student's gender identity or expression without the student's consent.\n\nWriting for the majority, Judge Daniel P. Collins leaned on the Supreme Court's March emergency order in Mirabelli v. Bonta. He called AB 1955 \"the antithesis of narrow tailoring\" because it \"flatly prohibits the sort of mandatory disclosure to parents that Mirabelli confirms is presumptively required.\"\n\nJudge Lucy H. Koh dissented. She wrote that \"school officials and teachers have the discretion to disclose\" such information and that the statute \"prohibits only mandating such disclosure.\" In other words, Sacramento's position is that telling parents is allowed, just never required. The ruling is narrow: it covers only the seven parents, and only while their children attend covered schools. AB 1955 stays in effect for everyone else, and the panel upheld the dismissal of Huntington Beach's claims for lack of standing. Attorney General Rob Bonta is defending the law and could appeal to the full Ninth Circuit or the Supreme Court.",
+    "official_name": "Gavin Newsom",
+    "official_title": "Governor of California",
+    "state": "CA",
+    "tags": [
+      "Schools",
+      "Health"
+    ],
+    "outrage_score": 6,
+    "source_name": "Washington Examiner",
+    "source_title": "Ninth Circuit hands parents win in fight over California schools’ secret gender-transition policy",
+    "source_url": "https://www.washingtonexaminer.com/news/justice/4849277/ninth-circuit-california-school-gender-policy/",
+    "source_published": "2026-12-31T22:54:28+00:00",
+    "sources": [
+      {
+        "outlet": "Washington Examiner",
+        "title": "Ninth Circuit hands parents win in fight over California schools’ secret gender-transition policy",
+        "url": "https://www.washingtonexaminer.com/news/justice/4849277/ninth-circuit-california-school-gender-policy/"
+      },
+      {
+        "outlet": "Particle",
+        "title": "Ninth Circuit Blocks Enforcement of California's AB 1955 for Seven Parents",
+        "url": "https://particle.news/story/ninth-circuit-blocks-enforcement-of-californias-ab-1955-for-seven-parents"
+      },
+      {
+        "outlet": "California Globe",
+        "title": "Ninth Circuit Partially Blocks California's Ban on Parental Notification Policies",
+        "url": "https://californiaglobe.com/fr/ninth-circuit-partially-blocks-californias-ban-on-parental-notification-policies/"
+      }
+    ],
+    "published_at": "2027-01-01T00:10:26+00:00",
+    "fact_check": "passed after revision"
+  },
+  {
     "id": "5882616181e9c21a",
     "slug": "2026-12-31-newsom-s-death-row-plan-was-one-vote-short-then-his-lifelong-friend-go",
     "headline": "Newsom's Death Row Plan Was One Vote Short. Then His 'Lifelong Friend' Got Sworn In.",
